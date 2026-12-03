@@ -41,7 +41,7 @@ acceptanceSnapshots.push({
   "milestoneCompletedAt": "2026-12-03T23:07:02.128Z",
   "description": "Publish two papers in Ideas",
   "releaseNotes": {
-    "summary": "This increment adds two papers to the Ideas Papers list, with first-party pages, direct PDFs, and Article metadata. Both paper pages mark Ideas as their current section in desktop and mobile navigation. Scope excludes a redesign of Ideas, manuscript revisions, gating, and changes to external distribution. Douglas Shimp accepted all nine increment tests and the package. Independent live review remains unfinished. Increment tests 002 and 003 were added to the standing suite as 839 and 840.",
+    "summary": "This increment adds two papers to the Ideas Papers list, with first-party pages, direct PDFs, and Article metadata. Both paper pages mark Ideas as their current section in desktop and mobile navigation. Scope excludes a redesign of Ideas, manuscript revisions, gating, and changes to external distribution. Douglas Shimp accepted all nine increment tests and the package. Independent live review remains unfinished. Increment tests 002 and 003 were added to the standing suite as 839 and 840. Douglas subsequently directed Pass verdicts for all nine increment tests and authorized a human override of item 000. The original failed initialization remains in the record.",
     "items": [
       {
         "text": "Added the two paper titles at the top of the Papers list.",
