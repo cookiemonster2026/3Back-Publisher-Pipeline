@@ -38,10 +38,10 @@ acceptanceSnapshots.push({
   "label": "December 3, 2026",
   "path": "/docs/acceptance-results/2026-12-03-1610/",
   "createdAt": "2026-12-03T16:10:26.106-06:00",
-  "milestoneCompletedAt": null,
-  "description": "Add two papers to Ideas",
+  "milestoneCompletedAt": "2026-12-03T23:07:02.128Z",
+  "description": "Publish two papers in Ideas",
   "releaseNotes": {
-    "summary": "This increment adds two papers to the Ideas Papers list, with first-party pages, direct PDFs, and Article metadata. Both paper pages mark Ideas as their current section in desktop and mobile navigation. Scope excludes a redesign of Ideas, manuscript revisions, gating, and changes to external distribution.",
+    "summary": "This increment adds two papers to the Ideas Papers list, with first-party pages, direct PDFs, and Article metadata. Both paper pages mark Ideas as their current section in desktop and mobile navigation. Scope excludes a redesign of Ideas, manuscript revisions, gating, and changes to external distribution. Douglas Shimp accepted all nine increment tests and the package. Independent live review remains unfinished. Increment tests 002 and 003 were added to the standing suite as 839 and 840.",
     "items": [
       {
         "text": "Added the two paper titles at the top of the Papers list.",
