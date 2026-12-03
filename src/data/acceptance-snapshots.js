@@ -30,3 +30,77 @@ acceptanceSnapshots.push({"id":"2026-09-29-1759","taskId":"01a0ef22-8939-7e33-a9
 acceptanceSnapshots.push({"id":"2026-09-30-1258","taskId":"9dc428c1-a06a-4bc0-b453-1e0a2adc0f2b","supersededBy":null,"label":"September 30, 2026","path":"/docs/acceptance-results/2026-09-30-1258/","createdAt":"2026-09-30T12:58:04.0401927-05:00","milestoneCompletedAt":null,"description":"Publish The Shortage That Cannot Hide","releaseNotes":{"summary":"Published The Shortage That Cannot Hide as a new Ideas article, listed it first under Ideas Posts, and supplied the approved article and social images. Updated only the shared footer X destination, organization sameAs X URL, and matching homepage test assertion from scrum_coach to 3backhq. Homepage Current Ideas, checklist item 714, and the Site Intent Map remain unchanged. No PDF, form, byline, version label, sales call to action, or unrelated redesign is included.","items":[{"text":"Published The Shortage That Cannot Hide using the approved copy and supplied data-center illustration.","files":["3Back-Shortage-That-Cannot-Hide-Short-Path-Codex-Prompt.md","3Back-Shortage-That-Cannot-Hide-Short-Path-Codex-Package-v2.md","3Back-Shortage-That-Cannot-Hide-Codex-Package-v1.md","Dzrgx.png"],"links":[{"label":"Article URL","href":"https://3back.com/ideas/the-shortage-that-cannot-hide/"},{"label":"Social image URL","href":"https://3back.com/social/the-shortage-that-cannot-hide.jpg"}]},{"text":"Added the article as the first Ideas Posts entry and updated the footer X destination.","links":[{"label":"Ideas URL","href":"https://3back.com/ideas/"},{"label":"Homepage URL","href":"https://3back.com/"},{"label":"X destination","href":"https://x.com/3backhq"}]}]},"builtAt":null,"deployedAt":null,"reviewedAt":null,"acceptedAt":null,"judgedAt":null,"pushAt":null,"commitSha":null});
 
 Object.assign(acceptanceSnapshots.find(({id}) => id === "2026-09-30-1258"), {milestoneCompletedAt: "2026-10-01T08:31:57.2476944-05:00", description: "Publish and close The Shortage That Cannot Hide", acceptedAt: "2026-10-01T08:31:57.2476944-05:00"});
+
+acceptanceSnapshots.push({
+  "id": "2026-12-03-1610",
+  "taskId": "f892e3c3-eb84-567d-b718-5b9a84757f84",
+  "supersededBy": null,
+  "label": "December 3, 2026",
+  "path": "/docs/acceptance-results/2026-12-03-1610/",
+  "createdAt": "2026-12-03T16:10:26.106-06:00",
+  "milestoneCompletedAt": null,
+  "description": "Add two papers to Ideas",
+  "releaseNotes": {
+    "summary": "This increment adds two papers to the Ideas Papers list, with first-party pages, direct PDFs, and Article metadata. Both paper pages mark Ideas as their current section in desktop and mobile navigation. Scope excludes a redesign of Ideas, manuscript revisions, gating, and changes to external distribution.",
+    "items": [
+      {
+        "text": "Added the two paper titles at the top of the Papers list.",
+        "links": [
+          {
+            "label": "Ideas URL",
+            "href": "https://3back.com/ideas"
+          }
+        ]
+      },
+      {
+        "text": "Be Brief. Be Bright. Begone.",
+        "files": [
+          "be-brief-be-bright-begone-v0.11.pdf",
+          "be-brief-be-bright-begone.webp"
+        ],
+        "links": [
+          {
+            "label": "Paper URL",
+            "href": "https://3back.com/papers/be-brief-be-bright-begone"
+          },
+          {
+            "label": "Public PDF URL",
+            "href": "https://3back.com/downloads/be-brief-be-bright-begone-v0.11.pdf"
+          },
+          {
+            "label": "Public social image URL",
+            "href": "https://3back.com/social/be-brief-be-bright-begone.webp"
+          }
+        ]
+      },
+      {
+        "text": "The New New Product Bottleneck Is Control",
+        "files": [
+          "the-new-new-product-bottleneck-is-control-v0.18.pdf",
+          "the-new-new-product-bottleneck-is-control.webp"
+        ],
+        "links": [
+          {
+            "label": "Paper URL",
+            "href": "https://3back.com/papers/the-new-new-product-bottleneck-is-control"
+          },
+          {
+            "label": "Public PDF URL",
+            "href": "https://3back.com/downloads/the-new-new-product-bottleneck-is-control-v0.18.pdf"
+          },
+          {
+            "label": "Public social image URL",
+            "href": "https://3back.com/social/the-new-new-product-bottleneck-is-control.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "builtAt": null,
+  "deployedAt": null,
+  "reviewedAt": null,
+  "acceptedAt": null,
+  "judgedAt": null,
+  "pushAt": null,
+  "commitSha": null
+});

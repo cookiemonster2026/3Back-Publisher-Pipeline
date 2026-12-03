@@ -1,5 +1,9 @@
 ---
 const currentPath = Astro.url.pathname;
+const normalizedPath = currentPath.replace(/\/+$/, "");
+const isNewIdeasPaper = normalizedPath === "/papers/be-brief-be-bright-begone"
+	|| normalizedPath === "/papers/the-new-new-product-bottleneck-is-control";
+const ideasCurrent = normalizedPath === "/ideas" ? "page" : isNewIdeasPaper ? "location" : undefined;
 const isHomepage = currentPath === "/";
 const isDomainGuides = currentPath === "/domain-guides" || currentPath === "/domain-guides/";
 const isWhyDomainExpertise = currentPath === "/why-domain-expertise-matters" || currentPath === "/why-domain-expertise-matters/";
@@ -51,7 +55,7 @@ const conversationLabel = isConversationFunnel ? "Start this conversation" : "St
 		<nav class="desktop-nav" aria-label="Primary navigation">
 			<a href="/operational-grip/" aria-current={currentPath === "/operational-grip/" ? "page" : undefined}>Operational Grip</a>
 			{isHomepage ? <a href="#engage">How to engage</a> : <>
-            <a href="/ideas/" aria-current={currentPath === "/ideas/" ? "page" : undefined}>Ideas</a>
+            <a href="/ideas/" aria-current={ideasCurrent}>Ideas</a>
             <a href="/about-us" aria-current={currentPath === "/about-us" ? "page" : undefined}>About</a>
           </>}
 		</nav>
@@ -71,7 +75,7 @@ const conversationLabel = isConversationFunnel ? "Start this conversation" : "St
 		<nav id="mobile-navigation" class="mobile-nav" aria-label="Mobile navigation" hidden>
 			<a href="/operational-grip/" aria-current={currentPath === "/operational-grip/" ? "page" : undefined}>Operational Grip</a>
 			{isHomepage ? <a href="#engage">How to engage</a> : <>
-            <a href="/ideas/" aria-current={currentPath === "/ideas/" ? "page" : undefined}>Ideas</a>
+            <a href="/ideas/" aria-current={ideasCurrent}>Ideas</a>
             <a href="/about-us" aria-current={currentPath === "/about-us" ? "page" : undefined}>About</a>
           </>}
 			<a class="button button-small" href={conversationHref} aria-current={currentPath === "/contact/" ? "page" : undefined}>{conversationLabel}</a>
@@ -136,7 +140,7 @@ const conversationLabel = isConversationFunnel ? "Start this conversation" : "St
 	.desktop-nav a, .desktop-nav span { white-space: nowrap; }
 	.desktop-nav a { text-decoration: none; }
 	.desktop-nav a:hover { color: var(--charcoal); text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 2px; text-underline-offset: 6px; }
-	.desktop-nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+	.desktop-nav a:is([aria-current="page"], [aria-current="location"]) { text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 2px; text-underline-offset: 6px; }
 	.button-small { min-height: 44px; padding: 8px 14px; font-size: var(--type-nav); }
 	.menu-toggle, .mobile-nav { display: none; }
 
@@ -152,7 +156,7 @@ const conversationLabel = isConversationFunnel ? "Start this conversation" : "St
 		.mobile-nav[hidden] { display: none; }
 		.mobile-nav > a:not(.button), .mobile-nav > span { min-height: 45px; display: flex; align-items: center; padding: 9px 10px; border-bottom: 1px solid var(--rule); color: var(--text-primary); font-size: var(--type-nav); font-weight: var(--font-weight-semibold); text-decoration: none; }
 		.mobile-nav > span { color: var(--slate); }
-		.mobile-nav > a[aria-current="page"]:not(.button) { border-left: 3px solid var(--amber); }
+		.mobile-nav > a:is([aria-current="page"], [aria-current="location"]):not(.button) { border-left: 3px solid var(--amber); }
 		.mobile-nav .button { margin-top: 12px; }
 		.menu-toggle:focus-visible, .mobile-nav a:focus-visible, .brand-lockup:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
 	}

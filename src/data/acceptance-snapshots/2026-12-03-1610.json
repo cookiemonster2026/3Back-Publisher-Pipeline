@@ -1,0 +1,121 @@
+{
+  "records": [
+    {
+      "item": "001",
+      "condition": "Ideas Papers list includes the two approved linked titles in order and preserves existing entries.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/ideas",
+      "checkedAt": "2026-12-03T16:10:26.106-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-03-1610"
+    },
+    {
+      "item": "002",
+      "condition": "Be Brief page renders the approved title, subtitle, byline, introduction, illustration, caption and direct PDF action without gating.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/papers/be-brief-be-bright-begone",
+      "checkedAt": "2026-12-03T16:10:26.106-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-03-1610"
+    },
+    {
+      "item": "003",
+      "condition": "Bottleneck page renders the approved title, subtitle, byline, selected illustration and direct PDF action without gating.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/papers/the-new-new-product-bottleneck-is-control",
+      "checkedAt": "2026-12-03T16:10:26.106-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-03-1610"
+    },
+    {
+      "item": "004",
+      "condition": "Be Brief serves exact approved six-page PDF v0.11 with complete metadata and intact links.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/downloads/be-brief-be-bright-begone-v0.11.pdf",
+      "checkedAt": "2026-12-03T16:10:26.106-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-03-1610"
+    },
+    {
+      "item": "005",
+      "condition": "Bottleneck serves exact approved nine-page PDF v0.18, including the selected opening image.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/downloads/the-new-new-product-bottleneck-is-control-v0.18.pdf",
+      "checkedAt": "2026-12-03T16:10:26.106-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-03-1610"
+    },
+    {
+      "item": "006",
+      "condition": "Be Brief public head and structured data match approved Stage 4 metadata.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/papers/be-brief-be-bright-begone",
+      "checkedAt": "2026-12-03T16:10:26.106-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-03-1610"
+    },
+    {
+      "item": "007",
+      "condition": "Bottleneck public head and structured data match approved Stage 4 metadata.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/papers/the-new-new-product-bottleneck-is-control",
+      "checkedAt": "2026-12-03T16:10:26.106-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-03-1610"
+    },
+    {
+      "item": "008",
+      "condition": "Be Brief page and its download control are usable at 320px, modern mobile and desktop.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/papers/be-brief-be-bright-begone",
+      "checkedAt": "2026-12-03T16:10:26.106-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-03-1610"
+    },
+    {
+      "item": "009",
+      "condition": "Bottleneck page and its download control are usable at 320px, modern mobile and desktop.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/papers/the-new-new-product-bottleneck-is-control",
+      "checkedAt": "2026-12-03T16:10:26.106-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-03-1610"
+    }
+  ]
+}

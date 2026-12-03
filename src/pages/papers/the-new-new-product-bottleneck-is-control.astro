@@ -1,0 +1,44 @@
+---
+import { Image } from "astro:assets";
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import { pageSeo } from "../../seo/registry.mjs";
+import illustration from "../../assets/papers/the-new-new-product-bottleneck-is-control.webp";
+
+const metadata = pageSeo["/papers/the-new-new-product-bottleneck-is-control"];
+---
+
+<SiteLayout metadata={metadata}>
+	<main id="main" class="paper-page">
+		<article class="reading" aria-labelledby="paper-title">
+			<header>
+				<p class="eyebrow">Paper</p>
+				<h1 id="paper-title">The New New Product Bottleneck Is Control</h1>
+				<p class="deck">How AI shifts the constraint in product development from generating solutions to making decisions about them.</p>
+				<p class="byline">By Douglas Shimp</p>
+				<a class="paper-download-button" href="/downloads/the-new-new-product-bottleneck-is-control-v0.18.pdf" download>
+					Download paper (PDF)
+					<span class="download-arrow" aria-hidden="true">↓</span>
+				</a>
+			</header>
+			<figure>
+				<Image src={illustration} alt="Person observing water moving through interconnected transparent vessels, with an open notebook on the workbench." layout="constrained" widths={[320, 640, 760, 1200, 1536]} sizes="(max-width: 800px) calc(100vw - 32px), 760px" />
+			</figure>
+		</article>
+	</main>
+</SiteLayout>
+
+<style>
+	.paper-page { color: var(--charcoal); background: var(--paper); }
+	.reading { width: min(760px, var(--shell)); margin-inline: auto; padding-block: clamp(54px, 8vw, 92px); }
+	.eyebrow { margin-bottom: 18px; color: var(--amber-text); font-weight: var(--font-weight-bold); letter-spacing: .08em; text-transform: uppercase; }
+	.eyebrow::before { content: ""; display: block; width: 52px; height: 4px; margin-bottom: 20px; background: var(--amber); }
+	h1 { font-size: clamp(2.4rem, 5vw, 4.25rem); line-height: 1.12; margin-bottom: 20px; }
+	.deck { font-size: var(--type-lead); line-height: var(--leading-lead); font-weight: var(--font-weight-semibold); }
+	.byline { margin-block: 20px 12px; }
+	.paper-download-button { display: inline-flex; align-items: center; gap: 24px; min-height: 50px; padding: 11px 18px; border: 2px solid var(--amber); color: var(--charcoal); font-weight: var(--font-weight-bold); line-height: 1.25; text-decoration: none; }
+	.paper-download-button:hover, .paper-download-button:focus-visible { background: var(--amber); color: var(--charcoal); }
+	.paper-download-button:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+	.download-arrow { font-size: 1.25rem; }
+	figure { margin: 36px 0 0; }
+	figure img { display: block; width: 100%; height: auto; }
+</style>

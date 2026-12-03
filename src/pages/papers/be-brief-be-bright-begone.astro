@@ -1,0 +1,48 @@
+---
+import { Image } from "astro:assets";
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import { pageSeo } from "../../seo/registry.mjs";
+import illustration from "../../assets/papers/be-brief-be-bright-begone.webp";
+
+const metadata = pageSeo["/papers/be-brief-be-bright-begone"];
+---
+
+<SiteLayout metadata={metadata}>
+	<main id="main" class="paper-page">
+		<article class="reading" aria-labelledby="paper-title">
+			<header>
+				<p class="eyebrow">Paper</p>
+				<h1 id="paper-title">Be Brief. Be Bright. Begone.</h1>
+				<p class="deck">Without Losing Operational Grip</p>
+				<p class="byline">By Douglas Shimp</p>
+				<p class="introduction">Engaging executives, sponsors, and senior stakeholders in decision-making within complex product development without losing Operational Grip.</p>
+				<a class="paper-download-button" href="/downloads/be-brief-be-bright-begone-v0.11.pdf" download>
+					Download paper (PDF)
+					<span class="download-arrow" aria-hidden="true">↓</span>
+				</a>
+			</header>
+			<figure>
+				<Image src={illustration} alt="Imagined London guild entrance with the words Be Brief, Be Bright, Begone carved above the doorway." layout="constrained" widths={[320, 640, 760, 1200, 1600]} sizes="(max-width: 800px) calc(100vw - 32px), 760px" />
+				<figcaption>An imagined reconstruction of the London guild entrance described by Roy Dickinson in 1942, depicted in the photographic style of the 1930s. AI-generated.</figcaption>
+			</figure>
+		</article>
+	</main>
+</SiteLayout>
+
+<style>
+	.paper-page { color: var(--charcoal); background: var(--paper); }
+	.reading { width: min(760px, var(--shell)); margin-inline: auto; padding-block: clamp(54px, 8vw, 92px); }
+	.eyebrow { margin-bottom: 18px; color: var(--amber-text); font-weight: var(--font-weight-bold); letter-spacing: .08em; text-transform: uppercase; }
+	.eyebrow::before { content: ""; display: block; width: 52px; height: 4px; margin-bottom: 20px; background: var(--amber); }
+	h1 { font-size: clamp(2.4rem, 5vw, 4.25rem); line-height: 1.12; margin-bottom: 20px; }
+	.deck { font-size: var(--type-lead); line-height: var(--leading-lead); font-weight: var(--font-weight-semibold); }
+	.byline { margin-block: 20px 12px; }
+	.introduction { max-width: 66ch; margin-bottom: 18px; font-size: 1.125rem; line-height: 1.6; }
+	.paper-download-button { display: inline-flex; align-items: center; gap: 24px; min-height: 50px; padding: 11px 18px; border: 2px solid var(--amber); color: var(--charcoal); font-weight: var(--font-weight-bold); line-height: 1.25; text-decoration: none; }
+	.paper-download-button:hover, .paper-download-button:focus-visible { background: var(--amber); color: var(--charcoal); }
+	.paper-download-button:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+	.download-arrow { font-size: 1.25rem; }
+	figure { margin: 36px 0 0; }
+	figure img { display: block; width: 100%; height: auto; }
+	figcaption { margin-top: 10px; color: var(--text-secondary); font-size: var(--type-caption); line-height: var(--leading-card); }
+</style>
