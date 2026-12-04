@@ -15,14 +15,15 @@ const metadata = pageSeo["/papers/be-brief-be-bright-begone"];
 				<h1 id="paper-title">Be Brief. Be Bright. Begone.</h1>
 				<p class="deck">Without Losing Operational Grip</p>
 				<p class="byline">By Douglas Shimp</p>
-				<p class="introduction">Engaging executives, sponsors, and senior stakeholders in decision-making within complex product development without losing Operational Grip.</p>
+				<p class="introduction">Engaging executives, sponsors, and senior stakeholders in decision-making within complex product development without losing <a href="/operational-grip/">Operational Grip</a>.</p>
 				<a class="paper-download-button" href="/downloads/be-brief-be-bright-begone-v0.11.pdf" download>
 					Download paper (PDF)
 					<span class="download-arrow" aria-hidden="true">↓</span>
 				</a>
+				<p class="paper-discussion-link"><a href="https://douglasshimp.substack.com/p/be-brief-be-bright-begone">Read and discuss this paper on Substack</a></p>
 			</header>
 			<figure>
-				<Image src={illustration} alt="Imagined London guild entrance with the words Be Brief, Be Bright, Begone carved above the doorway." layout="constrained" widths={[320, 640, 760, 1200, 1600]} sizes="(max-width: 800px) calc(100vw - 32px), 760px" />
+				<Image src={illustration} alt="A London guild entrance bearing the inscription “Be Brief. Be Bright. Begone.” A reminder to Domain Guides of the importance of supporting effective decision-making." layout="constrained" widths={[320, 640, 760, 1200, 1600]} sizes="(max-width: 800px) calc(100vw - 32px), 760px" />
 				<figcaption>An imagined reconstruction of the London guild entrance described by Roy Dickinson in 1942, depicted in the photographic style of the 1930s. AI-generated.</figcaption>
 			</figure>
 		</article>
@@ -41,6 +42,7 @@ const metadata = pageSeo["/papers/be-brief-be-bright-begone"];
 	.paper-download-button { display: inline-flex; align-items: center; gap: 24px; min-height: 50px; padding: 11px 18px; border: 2px solid var(--amber); color: var(--charcoal); font-weight: var(--font-weight-bold); line-height: 1.25; text-decoration: none; }
 	.paper-download-button:hover, .paper-download-button:focus-visible { background: var(--amber); color: var(--charcoal); }
 	.paper-download-button:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+	.paper-discussion-link { margin-top: 12px; }
 	.download-arrow { font-size: 1.25rem; }
 	figure { margin: 36px 0 0; }
 	figure img { display: block; width: 100%; height: auto; }

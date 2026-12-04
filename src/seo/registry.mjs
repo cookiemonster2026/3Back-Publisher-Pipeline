@@ -1472,7 +1472,7 @@ export const pageSeo = Object.freeze({
 			type: "article",
 			image: {
 				src: "/social/be-brief-be-bright-begone.webp",
-				alt: "Imagined London guild entrance with the words Be Brief, Be Bright, Begone carved above the doorway.",
+				alt: "A London guild entrance bearing the inscription “Be Brief. Be Bright. Begone.” A reminder to Domain Guides of the importance of supporting effective decision-making.",
 				width: 1600,
 				height: 1200,
 				type: "image/webp",
@@ -1503,7 +1503,7 @@ export const pageSeo = Object.freeze({
 			type: "article",
 			image: {
 				src: "/social/the-new-new-product-bottleneck-is-control.webp",
-				alt: "Person observing water moving through interconnected transparent vessels, with an open notebook on the workbench.",
+				alt: "A practitioner developing skilled judgment by observing water flow through interconnected glass vessels to understand constraints and system behavior.",
 				width: 1536,
 				height: 1024,
 				type: "image/webp",
