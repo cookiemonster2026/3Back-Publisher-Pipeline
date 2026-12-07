@@ -80,5 +80,17 @@ export const events = [
 		"date": "Jan 19",
 		"days": "Tue",
 		"url": "https://event.3back.com/scrum-better-with-kanban-january-19"
+	},
+	{
+		"month": "January 2027",
+		"course": "Advanced Certified ScrumMaster®",
+		"mark": "(A-CSM®)",
+		"seal": {
+			"src": "/assets/events/sa-adv_csm.png",
+			"alt": "Scrum Alliance Advanced Certified ScrumMaster certification seal"
+		},
+		"date": "Jan 27–28",
+		"days": "Wed–Thu",
+		"url": "https://event.3back.com/advanced-certified-scrummaster-january-27-28"
 	}
 ];
