@@ -112,10 +112,10 @@ acceptanceSnapshots.push({
   "label": "December 8, 2026",
   "path": "/docs/acceptance-results/2026-12-08-1051/",
   "createdAt": "2026-12-08T10:51:30.7638134-06:00",
-  "milestoneCompletedAt": null,
-  "description": "Publish the Scrum Dictionary reference",
+  "milestoneCompletedAt": "2026-12-08T17:45:25.809Z",
+  "description": "Publish the 3Back Scrum Dictionary",
   "releaseNotes": {
-    "summary": "This increment republishes the approved Scrum Dictionary as a first-party reference with a provenance home, A-Z index and secondary filter, 263 canonical term pages, 46 direct alias redirects, reviewed cross-references and backlinks, two continuation actions, an unchanged source PDF, a Learn footer link, and deterministic SEO metadata. Scope excludes substantive definition rewrites, a graph visualization, new images, analytics, runtime search, release, and changes to the existing Recognized Scrum Guide page.",
+    "summary": "The Scrum Dictionary is live on 3Back.com with its publication history, a filterable A-Z index, 263 definition pages, 46 alias redirects, and the original source PDF. Douglas Shimp verified and passed all 25 increment tests, authorized a human Pass for item 000, and accepted the release. Five checks joined the standing checklist as 841–845. Independent reviewer initialization and review were waived.",
     "items": [
       {
         "text": "Published the Scrum Dictionary home, approved history and domain boundary.",

@@ -42,6 +42,7 @@ export const deploymentMilestones = [
 	{"completedAt":"2026-09-23T16:28:05.5272516-05:00","description":"Publish Tales strips 200, 201, and 202"},
 	{"completedAt":"2026-10-01T08:31:57.2476944-05:00","description":"Publish and close The Shortage That Cannot Hide"},
 	{ completedAt: "2026-12-03T23:07:02.128Z", description: "Publish two papers in Ideas" },
+	{ completedAt: "2026-12-08T17:45:25.809Z", description: "Publish the 3Back Scrum Dictionary" },
 ];
 
 // Preserve the existing archive while adding future completed milestones.

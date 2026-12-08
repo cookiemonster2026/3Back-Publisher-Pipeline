@@ -4,7 +4,7 @@ This file is the shared verification source for future website changes. It conta
 
 ## Acceptance Testing Readiness
 
-000 — Initialize: The Independent AI Reviewer reads Reviewer Agents.md and confirms readiness to perform according to its instructions. At each handoff the builder resets this item to R Review. The reviewer records Pass or Fail; on Fail, identifies the blocker and stops. This readiness result is separate from the 102 active live-site verdicts.
+000 — Initialize: The Independent AI Reviewer reads Reviewer Agents.md and confirms readiness to perform according to its instructions. At each handoff the builder resets this item to R Review. The reviewer records Pass or Fail; on Fail, identifies the blocker and stops. This readiness result is separate from the 109 active live-site verdicts.
 
 ## Governing sources
 
@@ -42,7 +42,7 @@ Run an `Affected` item when the requested or resulting diff could change its con
 
 ### Status on /docs/acceptance-testing
 
-Live colors apply to the 102 active live items. Five retired conditions remain in source history but are omitted from the current results view and score. Green and red are live verdicts on a known condition. Blue means a known condition needs a live look. J means human judgment is needed to proceed. The implementer may only mark blue. An outside reviewer marks green, red, or J. Douglas decides J. The surface map is a starting point, not a closed list. Last checked ignores blue and J.
+Live colors apply to the 109 active live items. Five retired conditions remain in source history but are omitted from the current results view and score. Green and red are live verdicts on a known condition. Blue means a known condition needs a live look. J means human judgment is needed to proceed. The implementer may only mark blue. An outside reviewer marks green, red, or J. Douglas decides J. The surface map is a starting point, not a closed list. Last checked ignores blue and J.
 
 Retirement authority: Douglas approved the replacement homepage, route-specific header and regrouped footer, and the conflicting-test revisions in task `01a0bba0-a8c0-73b3-866c-49c7ae602c95`, implemented September 20, 2026. Retire 304 and 704–707 without deleting their conditions or historical evidence. Replacement coverage is 309 and 709–715. Production typography and colors are invariants, not new design choices; 109 adds regression coverage. Item 308 covers the approved homepage arrow grammar.
 
@@ -211,6 +211,14 @@ Promoted at Accept from the staff-docs, Product Ownership I, Product Ownership I
 | 840 | Affected | Agent | Bottleneck page renders the approved title, subtitle, byline, selected illustration and direct PDF action without gating. | Open <https://3back.com/papers/the-new-new-product-bottleneck-is-control>, compare the visible content with the approved package, and activate the direct PDF download. |
 
 Promoted at Accept from Two Papers suite `2026-12-03-1610`: increment 002 → standing 839 and increment 003 → standing 840.
+
+| 841 | Affected | Agent | The Scrum Dictionary home opening and domain boundary match the approved copy. | Open <https://3back.com/scrum-dictionary/> and compare the opening through the Recognized Scrum Guide program link with the approved homepage copy. |
+| 842 | Affected | Agent | The Scrum Dictionary source PDF is served unchanged and ungated. | Open <https://3back.com/downloads/3back-scrum-dictionary-source.pdf>. Verify 32 pages and SHA-256 `bfb627848fe5e387f1136e8d720b7aec6f91451f20c6c24d4903fd5ea4608678`. |
+| 843 | Affected | Agent | The Scrum Dictionary home SEO and structured data match the approved manifest. | Open <https://3back.com/scrum-dictionary/> and inspect the title, description, canonical, robots, social metadata, and JSON-LD. |
+| 844 | Affected | Agent | The production sitemap contains all and only the approved indexable Scrum Dictionary canonical URLs. | Open <https://3back.com/sitemap-index.xml> and compare the dictionary URLs in the referenced sitemap with the final route manifest. |
+| 845 | Affected | Agent | The mobile Scrum Dictionary index is readable and keyboard-operable. | Open <https://3back.com/scrum-dictionary/index/> at 390px and 320px. Exercise letter anchors, filtering, Clear, and term links by keyboard. |
+
+Promoted at Accept from Scrum Dictionary suite `2026-12-08-1051`: increment 001 → standing 841, 014 → 842, 019 → 843, 022 → 844, and 024 → 845.
 
 ## Human visual and executive review
 

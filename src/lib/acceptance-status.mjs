@@ -6,7 +6,7 @@ const reasons = { changed: "Surface changed.", "never-checked": "Never checked."
 const range = (first, last) => Array.from({ length: last - first + 1 }, (_, index) => String(first + index));
 export const PROCESS_ITEMS = Object.freeze(["001", "002", "003", "004", "005", "006", "007", "602", "606"]);
 export const RETIRED_ITEMS = Object.freeze(["304", "704", "705", "706", "707"]);
-export const LIVE_ITEMS = Object.freeze([...range(101, 109), ...range(201, 205), ...range(301, 303), ...range(305, 310), ...range(321, 324), ...range(401, 405), ...range(501, 508), "601", ...range(603, 605), ...range(607, 608), ...range(701, 703), ...range(708, 717), ...range(801, 840), ...range(901, 905)]);
+export const LIVE_ITEMS = Object.freeze([...range(101, 109), ...range(201, 205), ...range(301, 303), ...range(305, 310), ...range(321, 324), ...range(401, 405), ...range(501, 508), "601", ...range(603, 605), ...range(607, 608), ...range(701, 703), ...range(708, 717), ...range(801, 845), ...range(901, 905)]);
 const processItems = new Set(PROCESS_ITEMS);
 const liveItems = new Set(LIVE_ITEMS);
 const retiredItems = new Set(RETIRED_ITEMS);
@@ -77,7 +77,11 @@ export function acceptanceStatus(html, records) {
         return `<tr id="${item}" data-acceptance-row="${status}"><td class="acceptance-current-status" data-acceptance-status="${status}" title="${escapeHtml(detail)}"><span class="acceptance-status acceptance-status--${status}" role="img" aria-label="${escapeHtml(detail)}" title="${escapeHtml(detail)}">${symbols[status]}</span></td><td>${item}</td>${visibleRest}</tr>`;
       });
   });
-  for (const item of latest.keys()) if (!seen.has(item) && !incrementItems.has(item)) throw new Error(`Unknown acceptance item ${item}`);
+  for (const [item, record] of latest) {
+    // Numbered increment verdicts belong to their suite, not the standing board.
+    const suiteIncrement = record.suiteId && /^0(?!00)\d{2}$/.test(item);
+    if (!seen.has(item) && !incrementItems.has(item) && !suiteIncrement) throw new Error(`Unknown acceptance item ${item}`);
+  }
   if (!seen.size) throw new Error("No acceptance checklist items found");
   return { html: annotated, counts, applicable: counts.total, processCount, retiredCount, lastCheckedAt };
 }

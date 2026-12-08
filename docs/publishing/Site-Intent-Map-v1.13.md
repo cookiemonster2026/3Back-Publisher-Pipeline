@@ -1,11 +1,11 @@
 # 3Back Site Intent Map
 
-**Version:** 1.14
-**Date:** 2026-09-29
-**Scope:** Operational Grip cornerstone brief and portable executive brief. Unrelated route intents retained.
-**Acceptance:** The intentionally shipped `/operational-grip` route is recorded as the canonical web-native cornerstone brief. Production confirmation and acceptance are reported separately.
+**Version:** 1.15
+**Date:** 2026-12-08
+**Scope:** Record the Scrum Dictionary routes and Learn footer link at acceptance.
+**Acceptance:** Scrum Dictionary suite `2026-12-08-1051`.
 **Twin to:** Technical Manifest (`docs/publishing/technical-manifest.md`)
-**Update rule:** Increment version on material change. This Operational Grip intent update was explicitly authorized; production confirmation is reported separately.
+**Update rule:** Increment version on material change.
 
 This document states **why** each public surface exists and what it is supposed to do. It is not wireframes, full copy, or implementation detail.
 
@@ -51,7 +51,7 @@ Grip Check, Workshops, Domain Guides. Distinct entry points to bounded execution
 
 ### Footer Learn
 
-Training, Events, On-Demand Courses. Preserve the Product Ownership III on-demand exclusion.
+Training, Events, Scrum Dictionary, On-Demand Courses. Preserve the Product Ownership III on-demand exclusion.
 
 ### Footer Company
 
@@ -60,6 +60,13 @@ About, Reviews, Start a Conversation, Privacy Policy, Course Policy.
 ---
 
 ## Routes
+
+### `/scrum-dictionary/` and its index and definitions
+
+- The home is the permanent reference on 3Back.com and records the dictionary’s history, authorship, and domain boundary.
+- `/scrum-dictionary/index/` provides the A–Z index, term and alias filtering, and the original glossary PDF download.
+- `/scrum-dictionary/<term>/` provides the canonical definition, a source-page citation, related terms and reverse references where available, and links to 3Back training and the Recognized Scrum Guide program.
+- Canonical dictionary pages are indexable. Aliases and historical hub URLs redirect to the corresponding canonical pages.
 
 ### `/` — Homepage
 
