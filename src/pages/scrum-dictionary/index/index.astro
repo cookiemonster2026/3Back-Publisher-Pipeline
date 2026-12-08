@@ -1,0 +1,120 @@
+---
+import ScrumDictionaryNav from "../../../components/ScrumDictionaryNav.astro";
+import SiteLayout from "../../../layouts/SiteLayout.astro";
+import { dictionaryGroups, dictionaryIndexEntries, dictionaryLetters } from "../../../data/scrum-dictionary.mjs";
+import { pageSeo } from "../../../seo/registry.mjs";
+---
+
+<SiteLayout metadata={pageSeo["/scrum-dictionary/index"]}>
+	<main id="main" class="dictionary-index">
+		<ScrumDictionaryNav />
+		<header class="index-header section-rule">
+			<div class="shell">
+				<p class="eyebrow">309 source entries. 263 definition pages.</p>
+				<div class="index-title">
+					<h1>Scrum Dictionary Index</h1>
+					<a class="source-download" href="/downloads/3back-scrum-dictionary-source.pdf" download>Download source PDF</a>
+				</div>
+				<p class="lead">Browse the complete source vocabulary alphabetically. Synonyms and acronyms lead directly to their canonical definitions.</p>
+				<form class="filter" role="search" data-filter-form hidden>
+					<label for="dictionary-filter">Filter terms and aliases</label>
+					<div class="filter-row">
+						<input id="dictionary-filter" name="term" type="search" autocomplete="off" placeholder="Try Well-Formed Team or WFT" />
+						<button type="button" data-clear-filter>Clear</button>
+					</div>
+					<p class="filter-status" role="status" data-filter-count>{dictionaryIndexEntries.length} entries shown</p>
+				</form>
+				<ul class="filter-results entry-list" aria-label="Matching terms and aliases" data-filter-results hidden></ul>
+				<nav class="letter-nav" aria-label="Dictionary letters" data-letter-nav>
+					<ul>{dictionaryLetters.map((letter) => <li><a href={`#letter-${letter.toLowerCase()}`}>{letter}</a></li>)}</ul>
+				</nav>
+			</div>
+		</header>
+
+		<div class="shell grouped-index" data-dictionary-list>
+			{dictionaryGroups.map(({ letter, entries }) => (
+				<section id={`letter-${letter.toLowerCase()}`} data-letter-section>
+					<h2>{letter}</h2>
+					<ul class="entry-list">
+						{entries.map((entry) => (
+							<li data-index-entry data-search={`${entry.label} ${entry.canonicalLabel}`.toLowerCase()}>
+								<a href={entry.href}>{entry.label}</a>
+								{entry.isAlias && <span class="alias-note">see {entry.canonicalLabel}</span>}
+							</li>
+						))}
+					</ul>
+					<a class="back-to-top" href="#main">Back to top</a>
+				</section>
+			))}
+		</div>
+	</main>
+</SiteLayout>
+
+<script is:inline>
+	const input = document.querySelector("#dictionary-filter");
+	const clear = document.querySelector("[data-clear-filter]");
+	const entries = [...document.querySelectorAll("[data-index-entry]")];
+	const count = document.querySelector("[data-filter-count]");
+	const form = document.querySelector("[data-filter-form]");
+	const results = document.querySelector("[data-filter-results]");
+	const letterNav = document.querySelector("[data-letter-nav]");
+	const dictionaryList = document.querySelector("[data-dictionary-list]");
+	const applyFilter = () => {
+		const query = input.value.trim().toLowerCase();
+		const filtering = query.length > 0;
+		const matches = filtering ? entries.filter((entry) => entry.dataset.search.includes(query)) : [];
+		letterNav.hidden = filtering;
+		dictionaryList.hidden = filtering;
+		results.replaceChildren(...matches.map((entry) => entry.cloneNode(true)));
+		results.hidden = matches.length === 0;
+		count.textContent = !filtering ? entries.length + " entries shown"
+			: matches.length === 0 ? "No terms match that filter."
+			: matches.length === 1 ? "1 match" : matches.length + " matches";
+	};
+	input.addEventListener("input", applyFilter);
+	clear.addEventListener("click", () => { input.value = ""; applyFilter(); input.focus(); });
+	form.addEventListener("submit", (event) => event.preventDefault());
+	window.addEventListener("pageshow", applyFilter);
+	applyFilter();
+	form.hidden = false;
+</script>
+
+<style>
+	.dictionary-index { background: var(--paper); }
+	.index-header { padding: 76px 0 54px; background: var(--reading); }
+	.eyebrow { margin-bottom: 14px; color: var(--amber-text); font-size: var(--type-caption); font-weight: var(--font-weight-bold); letter-spacing: var(--tracking-caption); text-transform: uppercase; }
+	.index-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 28px; margin-bottom: 20px; }
+	.index-title h1 { margin: 0; }
+	.source-download { display: inline-flex; align-items: center; min-height: 44px; font-weight: var(--font-weight-semibold); text-decoration-color: var(--amber); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+	.lead { max-width: 760px; margin-bottom: 38px; font-size: var(--type-lead); line-height: var(--leading-lead); }
+	.filter { max-width: 760px; }
+	.filter label { display: block; margin-bottom: 8px; font-weight: var(--font-weight-bold); }
+	.filter-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+	.filter input { width: 100%; min-height: 50px; padding: 10px 14px; border: 2px solid var(--charcoal); background: white; color: var(--charcoal); }
+	.filter button { min-height: 50px; padding: 10px 18px; border: 2px solid var(--charcoal); background: transparent; color: var(--charcoal); font-weight: var(--font-weight-bold); }
+	.filter button:hover { background: var(--charcoal); color: var(--paper); }
+	.filter-status { margin: 9px 0 0; color: var(--text-secondary); font-size: var(--type-caption); }
+	.letter-nav { margin-top: 34px; }
+	.letter-nav ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+	.letter-nav a { display: inline-flex; width: 39px; height: 39px; align-items: center; justify-content: center; border: 1px solid var(--rule); background: var(--paper); font-weight: var(--font-weight-bold); text-decoration: none; }
+	.letter-nav a:hover { border-color: var(--amber); background: var(--amber); }
+	.grouped-index { padding-block: 70px 96px; }
+	.grouped-index section { display: grid; grid-template-columns: 80px minmax(0, 1fr) auto; gap: 34px; padding: 38px 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 108px; }
+	.grouped-index h2 { margin: 0; color: var(--amber-text); font-size: 2.8rem; line-height: 1; }
+	.entry-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px 30px; margin: 0; padding: 0; list-style: none; }
+	.entry-list li { min-width: 0; overflow-wrap: anywhere; }
+	.entry-list li a { font-weight: var(--font-weight-semibold); text-decoration-color: var(--amber); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+	.filter-results { max-width: 760px; margin-top: 18px; }
+	.dictionary-index [hidden] { display: none; }
+	.alias-note { display: block; color: var(--text-secondary); font-size: var(--type-caption); line-height: 1.35; }
+	.back-to-top { align-self: start; color: var(--text-secondary); font-size: var(--type-caption); font-weight: var(--font-weight-semibold); }
+	@media (max-width: 900px) {
+		.entry-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	}
+	@media (max-width: 620px) {
+		.index-header { padding-top: 56px; }
+		.grouped-index section { grid-template-columns: 52px minmax(0, 1fr); gap: 20px; }
+		.entry-list { grid-template-columns: 1fr; }
+		.back-to-top { grid-column: 2; }
+	}
+</style>

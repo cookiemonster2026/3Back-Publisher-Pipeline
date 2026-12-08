@@ -104,3 +104,52 @@ acceptanceSnapshots.push({
   "pushAt": null,
   "commitSha": null
 });
+
+acceptanceSnapshots.push({
+  "id": "2026-12-08-1051",
+  "taskId": "c5457cd5-b8d1-534b-a2ae-41388d33e807",
+  "supersededBy": null,
+  "label": "December 8, 2026",
+  "path": "/docs/acceptance-results/2026-12-08-1051/",
+  "createdAt": "2026-12-08T10:51:30.7638134-06:00",
+  "milestoneCompletedAt": null,
+  "description": "Publish the Scrum Dictionary reference",
+  "releaseNotes": {
+    "summary": "This increment republishes the approved Scrum Dictionary as a first-party reference with a provenance home, A-Z index and secondary filter, 263 canonical term pages, 46 direct alias redirects, reviewed cross-references and backlinks, two continuation actions, an unchanged source PDF, a Learn footer link, and deterministic SEO metadata. Scope excludes substantive definition rewrites, a graph visualization, new images, analytics, runtime search, release, and changes to the existing Recognized Scrum Guide page.",
+    "items": [
+      {
+        "text": "Published the Scrum Dictionary home, approved history and domain boundary.",
+        "files": ["Homepage-Content.md", "Historical-References.md"],
+        "links": [
+          {"label": "Dictionary home", "href": "https://3back.com/scrum-dictionary/"},
+          {"label": "About the Dictionary", "href": "https://3back.com/scrum-dictionary/#about-the-dictionary"}
+        ]
+      },
+      {
+        "text": "Published the complete A-Z index and 263 canonical term pages from the approved 309-record corpus.",
+        "files": ["publication-data.json", "route-metadata-manifest.json"],
+        "links": [
+          {"label": "Dictionary index", "href": "https://3back.com/scrum-dictionary/index/"},
+          {"label": "Storyotype specimen", "href": "https://3back.com/scrum-dictionary/storyotype/"},
+          {"label": "Done specimen", "href": "https://3back.com/scrum-dictionary/done/"}
+        ]
+      },
+      {
+        "text": "Published the unchanged authoritative source PDF and direct historic and alias redirects.",
+        "files": ["Glossary _211026(1).pdf", "SHA256SUMS"],
+        "links": [
+          {"label": "Source PDF", "href": "https://3back.com/downloads/3back-scrum-dictionary-source.pdf"},
+          {"label": "Historic hub redirect", "href": "https://3back.com/scrumdictionary/"},
+          {"label": "WFT alias redirect", "href": "https://3back.com/scrum-dictionary/wft/"}
+        ]
+      }
+    ]
+  },
+  "builtAt": null,
+  "deployedAt": null,
+  "reviewedAt": null,
+  "acceptedAt": null,
+  "judgedAt": null,
+  "pushAt": null,
+  "commitSha": null
+});

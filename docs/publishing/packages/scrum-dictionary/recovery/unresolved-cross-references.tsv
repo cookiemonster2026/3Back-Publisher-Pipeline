@@ -1,0 +1,28 @@
+entry_id	term	source_page	kind	reference	disposition	status
+sd-0003	Acceptance Criteria	1	see_also	General Agreement	retain original text without hyperlink	open for improvement
+sd-0005	Actionable Story	1	see_also	Ready Story	retain original text without hyperlink	open for improvement
+sd-0052	Coordinator	6	see_also	Stay-At- Home	retain original text without hyperlink	open for improvement
+sd-0055	Cross-Cutting Workgroup	7	see_also	Team- of-Teams	retain original text without hyperlink	open for improvement
+sd-0064	Definition of Ready (DoR)	7	see_also	Ready Story	retain original text without hyperlink	open for improvement
+sd-0070	Do Work	8	see_also	Ready Story	retain original text without hyperlink	open for improvement
+sd-0072	Done	8	see_also	General Agreement	retain original text without hyperlink	open for improvement
+sd-0082	Exemplar Story	9	see_also	Effort [ for a Story]	retain original text without hyperlink	open for improvement
+sd-0087	Flow Management Team	10	see_also	Pod Management Team	retain original text without hyperlink	open for improvement
+sd-0103	Guidance	11	see_also	Accountable	retain original text without hyperlink	open for improvement
+sd-0108	Ideal Effort	11	see_also	Ideal Engineering Hour/ Day	retain original text without hyperlink	open for improvement
+sd-0149	Pod	15	see_also	Pod Management Team	retain original text without hyperlink	open for improvement
+sd-0151	Pod Owner	15	see_also	Pod Management Team	retain original text without hyperlink	open for improvement
+sd-0157	Product Backlog	16	see_also	Product- Product	retain original text without hyperlink	open for improvement
+sd-0159	Product Champion	16	see_also	Product-Product Owner	retain original text without hyperlink	open for improvement
+sd-0191	Responsible	19	see_also	Accountable	retain original text without hyperlink	open for improvement
+sd-0209	Scrum Master	20	see_also	Team Coach	retain original text without hyperlink	open for improvement
+sd-0232	Sprint Forecast	23	see_also	Accountable	retain original text without hyperlink	open for improvement
+sd-0235	Sprint Objective	23	see_also	Accountable	retain original text without hyperlink	open for improvement
+sd-0261	Swarming	26	see_also	Team Swarm. Three-People-at-a-Whiteboard	retain original text without hyperlink	open for improvement
+sd-0267	Team Captain	27	see_also	Team’s Product Owner	retain original text without hyperlink	open for improvement
+sd-0295	Well-Defined Story	30	see_also	Ready Story	retain original text without hyperlink	open for improvement
+sd-0296	Well-Formed Team	30	see_also	Self- Contained	retain original text without hyperlink	open for improvement
+sd-0302	Work Backlog	30	see_also	Ready Story	retain original text without hyperlink	open for improvement
+sd-0302	Work Backlog	30	see_also	Team- Product	retain original text without hyperlink	open for improvement
+sd-0306	WorkRate	31	see_also	EffortPoints	retain original text without hyperlink	open for improvement
+sd-0306	WorkRate	31	see_also	Ideal Engineering Hours/Days	retain original text without hyperlink	open for improvement

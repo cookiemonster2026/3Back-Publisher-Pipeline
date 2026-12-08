@@ -1,0 +1,32 @@
+---
+const currentPath = Astro.url.pathname.replace(/\/+$/, "") || "/";
+const items = [
+	{ href: "/scrum-dictionary/", path: "/scrum-dictionary", label: "Scrum Dictionary" },
+	{ href: "/scrum-dictionary/index/", path: "/scrum-dictionary/index", label: "Dictionary Index" },
+	{ href: "/scrum-dictionary/#about-the-dictionary", path: "/scrum-dictionary", label: "About the Dictionary", fragment: true },
+];
+---
+
+<nav class="dictionary-nav" aria-label="Scrum Dictionary">
+	<ul>
+		{items.map((item) => (
+			<li>
+				<a
+					href={item.href}
+					aria-current={!item.fragment && currentPath === item.path ? "page" : undefined}
+				>{item.label}</a>
+			</li>
+		))}
+	</ul>
+</nav>
+
+<style>
+	.dictionary-nav { border-block: 1px solid var(--rule); background: var(--reading); }
+	.dictionary-nav ul { display: flex; flex-wrap: wrap; gap: 0 28px; width: var(--shell); margin: 0 auto; padding: 15px 0; list-style: none; }
+	.dictionary-nav a { display: inline-block; padding: 5px 0; color: var(--text-secondary); font-weight: var(--font-weight-semibold); text-decoration: none; }
+	.dictionary-nav a:hover { color: var(--charcoal); text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+	.dictionary-nav a[aria-current="page"] { color: var(--charcoal); text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+	@media (max-width: 720px) {
+		.dictionary-nav ul { gap: 4px 20px; padding-block: 12px; }
+	}
+</style>

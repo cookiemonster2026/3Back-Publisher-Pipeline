@@ -1,0 +1,62 @@
+id	entry_id	term	source_page	kind	original_reference	proposed_resolution	editorial_decision	status
+EX-0001	sd-0003	Acceptance Criteria	1	unresolved_see_also	General Agreement	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0002	sd-0005	Actionable Story	1	unresolved_see_also	Ready Story	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0003	sd-0005	Actionable Story	1	unresolved_alias	Ready Story	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0004	sd-0005	Actionable Story	1	alias_review	Ready Story	Review pure-alias status and canonical target; compare source cross-references.		open
+EX-0005	sd-0014	Alignment	2	possible_layout_hyphenation	1800- 1891	Compare with source line endings; preserve semantic hyphens.		open
+EX-0006	sd-0050	Continuous Flow	6	possible_layout_hyphenation	as- needed	Compare with source line endings; preserve semantic hyphens.		open
+EX-0007	sd-0051	Continuous Planning	6	possible_layout_hyphenation	decision- making	Compare with source line endings; preserve semantic hyphens.		open
+EX-0008	sd-0052	Coordinator	6	unresolved_see_also	Stay-At- Home	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0009	sd-0052	Coordinator	6	possible_layout_hyphenation	At- Home	Compare with source line endings; preserve semantic hyphens.		open
+EX-0010	sd-0055	Cross-Cutting Workgroup	7	unresolved_see_also	Team- of-Teams	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0011	sd-0055	Cross-Cutting Workgroup	7	possible_layout_hyphenation	Team- of	Compare with source line endings; preserve semantic hyphens.		open
+EX-0012	sd-0064	Definition of Ready (DoR)	7	unresolved_see_also	Ready Story	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0013	sd-0064	Definition of Ready (DoR)	7	alias_review	Ready	Review pure-alias status and canonical target; compare source cross-references.		open
+EX-0014	sd-0070	Do Work	8	unresolved_see_also	Ready Story	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0015	sd-0072	Done	8	unresolved_see_also	General Agreement	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0016	sd-0073	Doneness Agreement	8	layout_variant	Story Agree- ment	Check PDF line-wrap -> Story Agreement		open
+EX-0017	sd-0073	Doneness Agreement	8	possible_layout_hyphenation	Agree- ment	Compare with source line endings; preserve semantic hyphens.		open
+EX-0018	sd-0082	Exemplar Story	9	unresolved_see_also	Effort [ for a Story]	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0019	sd-0087	Flow Management Team	10	unresolved_see_also	Pod Management Team	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0020	sd-0087	Flow Management Team	10	alias_review	Pod Flow Management Team	Review pure-alias status and canonical target; compare source cross-references.		open
+EX-0021	sd-0096	GO	10	nontrivial_alias	acronym for Guidance and Objectives. GOs are typically developed by Business Owners to help Team Captains and Product Champions with their decision-making.	Keep substantive entry or resolve ambiguity by human judgment.		open
+EX-0022	sd-0097	Gold-Plating	10	possible_layout_hyphenation	well- defined	Compare with source line endings; preserve semantic hyphens.		open
+EX-0023	sd-0103	Guidance	11	unresolved_see_also	Accountable	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0024	sd-0108	Ideal Effort	11	unresolved_see_also	Ideal Engineering Hour/ Day	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0025	sd-0115	Increment	12	typographical_correction	As the Team completes each Story, it continuously produces Results (proposed and partial Deliverables) that require Stakeholder feedback. These Results are accumulated to product a Product Increment, and the Increment should always be “Done” and in reviewable condition. (see Product)	Review obvious duplicated word or product/produce typo; retain original text.		open
+EX-0026	sd-0120	Item	12	nontrivial_alias	Short for Backlog Item, synonym for Story.	Keep substantive entry or resolve ambiguity by human judgment.		open
+EX-0027	sd-0149	Pod	15	unresolved_see_also	Pod Management Team	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0028	sd-0151	Pod Owner	15	unresolved_see_also	Pod Management Team	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0029	sd-0157	Product Backlog	16	unresolved_see_also	Product- Product	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0030	sd-0157	Product Backlog	16	possible_layout_hyphenation	Product- Product	Compare with source line endings; preserve semantic hyphens.		open
+EX-0031	sd-0163	Product Owner Team	16	possible_layout_hyphenation	of- Teams	Compare with source line endings; preserve semantic hyphens.		open
+EX-0032	sd-0176	PwP	18	title_variant	People with Power	Review title variant -> People with Power (PwP)		open
+EX-0033	sd-0176	PwP	18	title_variant	People with Power	Review title variant -> People with Power (PwP)		open
+EX-0034	sd-0176	PwP	18	alias_review	People with Power	Review pure-alias status and canonical target; compare source cross-references.		open
+EX-0035	sd-0188	Representative	19	layout_variant	Team Represent- ative	Check PDF line-wrap -> Team Representative		open
+EX-0036	sd-0188	Representative	19	possible_layout_hyphenation	Represent- ative	Compare with source line endings; preserve semantic hyphens.		open
+EX-0037	sd-0191	Responsible	19	unresolved_see_also	Accountable	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0038	sd-0209	Scrum Master	20	unresolved_see_also	Team Coach	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0039	sd-0213	Scrum Team	21	possible_layout_hyphenation	co- located	Compare with source line endings; preserve semantic hyphens.		open
+EX-0040	sd-0232	Sprint Forecast	23	unresolved_see_also	Accountable	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0041	sd-0235	Sprint Objective	23	unresolved_see_also	Accountable	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0042	sd-0241	Squad Leader	24	possible_layout_hyphenation	lower- ranking	Compare with source line endings; preserve semantic hyphens.		open
+EX-0043	sd-0243	Standard of Care	24	title_variant	Definition of Done	Review title variant -> Definition of Done (DoD)		open
+EX-0044	sd-0259	Swarm	26	alias_review	Team Swarm	Review pure-alias status and canonical target; compare source cross-references.		open
+EX-0045	sd-0261	Swarming	26	unresolved_see_also	Team Swarm. Three-People-at-a-Whiteboard	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0046	sd-0265	Team-at-a-Table	26	possible_layout_hyphenation	goal- setting	Compare with source line endings; preserve semantic hyphens.		open
+EX-0047	sd-0273	Team Representative	27	possible_layout_hyphenation	as- needed	Compare with source line endings; preserve semantic hyphens.		open
+EX-0048	sd-0280	Three-People-at-a-Whiteboard	28	possible_layout_hyphenation	problem- solving	Compare with source line endings; preserve semantic hyphens.		open
+EX-0049	sd-0283	Transformation Team	28	title_variant	People with Power	Review title variant -> People with Power (PwP)		open
+EX-0050	sd-0295	Well-Defined Story	30	unresolved_see_also	Ready Story	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0051	sd-0296	Well-Formed Team	30	unresolved_see_also	Self- Contained	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0052	sd-0296	Well-Formed Team	30	possible_layout_hyphenation	Self- Contained; well- formed	Compare with source line endings; preserve semantic hyphens.		open
+EX-0053	sd-0302	Work Backlog	30	unresolved_see_also	Ready Story	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0054	sd-0302	Work Backlog	30	unresolved_see_also	Team- Product	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0055	sd-0302	Work Backlog	30	possible_layout_hyphenation	Team- Product	Compare with source line endings; preserve semantic hyphens.		open
+EX-0056	sd-0306	WorkRate	31	unresolved_see_also	EffortPoints	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0057	sd-0306	WorkRate	31	unresolved_see_also	Ideal Engineering Hours/Days	Resolve against source titles, or retain as unlinked text; no guessed target.		open
+EX-0058	sd-0308	XP	31	title_variant	eXtreme Programming	Review title variant -> eXtreme Programming (XP)		open
+EX-0059	sd-0308	XP	31	title_variant	eXtreme Programming	Review title variant -> eXtreme Programming (XP)		open
+EX-0060	sd-0308	XP	31	alias_review	eXtreme Programming	Review pure-alias status and canonical target; compare source cross-references.		open
+EX-0061	sd-0309	Zombie Scrum	31	malformed_reference_clause	(see Scrum Guide, Sprint Backlog, Team Captain))	Inspect unmatched closing punctuation in source.		open

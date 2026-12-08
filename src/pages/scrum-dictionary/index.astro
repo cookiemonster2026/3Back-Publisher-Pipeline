@@ -1,0 +1,112 @@
+---
+import ScrumDictionaryNav from "../../components/ScrumDictionaryNav.astro";
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import { pageSeo } from "../../seo/registry.mjs";
+---
+
+<SiteLayout metadata={pageSeo["/scrum-dictionary"]}>
+	<main id="main" class="dictionary-home">
+		<ScrumDictionaryNav />
+		<header class="opening section-rule">
+			<div class="shell opening-grid">
+				<div>
+					<p class="eyebrow">A 3Back reference work</p>
+					<h1>Scrum Dictionary</h1>
+					<p class="thesis">The terminology changes. The underlying problem does not.</p>
+				</div>
+				<div class="opening-copy">
+					<p>Decades of discussion about Scrum, Agile and effective teamwork repeatedly return to the same fundamental challenge: organizing people so they can bring their collective intellect to bear on complex problems as demand emerges.</p>
+					<p>When teams can pull work in response to demand, bring the necessary intellect to bear on complex problems, swarm appropriately and adapt through meaningful feedback, many distinctions between named methodologies lose their operational significance.</p>
+					<p>Too often, debating terminology displaces understanding the work itself.</p>
+					<p>The Scrum Dictionary captures distinctions that have proven useful across decades of professional practice and across multiple domains.</p>
+					<p>It cannot determine which distinctions matter in your domain or how they should be applied. That requires domain knowledge, experience and judgment.</p>
+					<p>Developing that applied capability is central to our <a href="/training/recognized-scrum-guide/">Recognized Scrum Guide program</a>.</p>
+					<p class="browse"><a class="button" href="/scrum-dictionary/index/">Browse the Dictionary</a></p>
+				</div>
+			</div>
+		</header>
+
+		<section class="provenance" id="about-the-dictionary" aria-labelledby="about-heading">
+			<div class="shell">
+				<p class="eyebrow">History and provenance</p>
+				<h2 id="about-heading">About the Dictionary</h2>
+				<p class="provenance-lead">The Scrum Dictionary represents decades of intellectual development, professional practice and collaboration by Dan Rawsthorne, Doug Shimp and their colleagues. The account of its early development draws on their professional history; the references below identify related publications and documented contributions.</p>
+
+				<div class="timeline">
+					<section><p class="period">1997-2002</p><h3>Early intellectual foundations</h3><p>Our work emerged through discussions about software development, effective use cases, software patterns, validation-centric development and team collaboration. These discussions included participation in Ward Cunningham's original C2 Wiki and work within the community surrounding Alistair Cockburn's <cite>Writing Effective Use Cases</cite>.</p></section>
+					<section><p class="period">2003-2009</p><h3>Developing a working vocabulary</h3><p>As our Scrum practice and teaching developed, we accumulated and refined terminology to describe the realities of product development and effective teamwork. The historical record includes Guy Beaver's 2007 article <cite>The Agile-V Balanced Scorecard Metrics</cite>, identified by Doug as a reference to their discussions of team focus and validation-centric processes.</p></section>
+					<section><p class="period">2010-2011</p><h3>Emergence of the Scrum Dictionary</h3><p>Doug Shimp launched ScrumDictionary.com in 2010. The dictionary took shape alongside <cite>Exploring Scrum: The Fundamentals</cite>, by Dan Rawsthorne with Doug Shimp.</p></section>
+					<section><p class="period">2012-2025</p><h3>Continued development</h3><p>The dictionary evolved through professional practice, training and subsequent publications.</p></section>
+					<section><p class="period">2026 onward</p><h3>The dictionary’s permanent home</h3><p>We moved the content from ScrumDictionary.com to 3Back.com. This edition is the definitive reference for the Scrum Dictionary. We’ll continue to refine the definitions and document the history of the work.</p></section>
+				</div>
+			</div>
+		</section>
+
+		<section class="contributors section-rule" aria-labelledby="contributors-heading">
+			<div class="shell narrow">
+				<h2 id="contributors-heading">Authors and contributors</h2>
+				<p>Dan Rawsthorne and Doug Shimp, with contributions from colleagues and the sources identified in individual definitions.</p>
+				<p>Published and maintained by 3Back LLC, The Team Execution Company.</p>
+			</div>
+		</section>
+
+		<section class="references" aria-labelledby="references-heading">
+			<div class="shell narrow">
+				<h2 id="references-heading">Historical references</h2>
+				<ul>
+					<li>Ward Cunningham's <a href="https://wiki.c2.com/">C2 Wiki</a>.</li>
+					<li>Alistair Cockburn, <cite>Writing Effective Use Cases</cite>.</li>
+					<li><cite>Patterns for Effective Use Cases</cite> (2002), including Dan Rawsthorne's CapturedAbstraction pattern. <a href="https://www.oreilly.com/library/view/patterns-for-effective/0201721848/">Publication reference</a>.</li>
+					<li>Guy Beaver, <a href="https://www.stickyminds.com/article/agile-v-balanced-scorecard-metrics"><cite>The Agile-V Balanced Scorecard Metrics</cite></a> (2007).</li>
+					<li>Dan Rawsthorne with Doug Shimp, <cite>Exploring Scrum: The Fundamentals</cite> (2011).</li>
+					<li><a href="https://www.scrum.org/forum/scrum-forum/12736/scrum-30-hell-or-heaven">Scrum Dictionary historical reference</a> (2017).</li>
+				</ul>
+				<div class="closing-actions">
+					<a class="button" href="/scrum-dictionary/index/">Browse the Dictionary</a>
+					<a class="source-link" href="/downloads/3back-scrum-dictionary-source.pdf">Download the source glossary PDF</a>
+				</div>
+			</div>
+		</section>
+	</main>
+</SiteLayout>
+
+<style>
+	.dictionary-home { background: var(--paper); }
+	.opening { padding: 88px 0 92px; }
+	.opening-grid { display: grid; grid-template-columns: minmax(280px, .8fr) minmax(0, 1.2fr); gap: 72px; align-items: start; }
+	.eyebrow { margin-bottom: 16px; color: var(--amber-text); font-size: var(--type-caption); font-weight: var(--font-weight-bold); letter-spacing: var(--tracking-caption); text-transform: uppercase; }
+	h1 { margin-bottom: 20px; }
+	.thesis { max-width: 520px; margin: 0; color: var(--text-secondary); font-size: clamp(1.35rem, 2.4vw, 2rem); font-weight: var(--font-weight-semibold); line-height: 1.35; }
+	.opening-copy { max-width: 720px; font-size: 1.125rem; line-height: 1.72; }
+	.opening-copy p { margin-bottom: 22px; }
+	.opening-copy a:not(.button), .references a, .source-link { font-weight: var(--font-weight-semibold); text-decoration-color: var(--amber); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+	.browse { margin-top: 34px; margin-bottom: 0; }
+	.provenance { padding: 104px 0; background: var(--reading); scroll-margin-top: 24px; }
+	.provenance h2 { max-width: 760px; }
+	.provenance-lead { max-width: 800px; margin-bottom: 52px; font-size: 1.2rem; line-height: 1.65; }
+	.timeline { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); }
+	.timeline section { min-height: 260px; padding: 32px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+	.timeline section:last-child { grid-column: 1 / -1; min-height: auto; }
+	.timeline h3 { margin-bottom: 14px; }
+	.timeline p:last-child { margin-bottom: 0; }
+	.period { margin-bottom: 12px; color: var(--amber-text); font-weight: var(--font-weight-bold); letter-spacing: .05em; }
+	.contributors, .references { padding: 86px 0; }
+	.narrow { max-width: 850px; }
+	.contributors h2, .references h2 { font-size: clamp(2rem, 4vw, 3rem); }
+	.contributors p, .references li { font-size: 1.1rem; line-height: 1.65; }
+	.references ul { padding-left: 24px; }
+	.references li { margin-bottom: 13px; padding-left: 5px; }
+	.closing-actions { display: flex; flex-wrap: wrap; gap: 22px 28px; align-items: center; margin-top: 38px; }
+	@media (max-width: 820px) {
+		.opening-grid { grid-template-columns: 1fr; gap: 40px; }
+		.timeline { grid-template-columns: 1fr; }
+		.timeline section:last-child { grid-column: auto; }
+	}
+	@media (max-width: 520px) {
+		.opening { padding: 60px 0 68px; }
+		.provenance { padding: 74px 0; }
+		.timeline section { min-height: auto; padding: 25px 22px; }
+		.closing-actions { align-items: stretch; flex-direction: column; }
+		.closing-actions .button { width: 100%; }
+	}
+</style>

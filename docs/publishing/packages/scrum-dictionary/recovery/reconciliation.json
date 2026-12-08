@@ -1,0 +1,409 @@
+{
+  "source": "Glossary _211026(1).pdf",
+  "sha256": "bfb627848fe5e387f1136e8d720b7aec6f91451f20c6c24d4903fd5ea4608678",
+  "source_pages": 32,
+  "entry_starts": 309,
+  "starts_by_page": [
+    7,
+    7,
+    10,
+    11,
+    11,
+    8,
+    13,
+    8,
+    11,
+    12,
+    11,
+    12,
+    13,
+    11,
+    10,
+    9,
+    10,
+    12,
+    14,
+    10,
+    7,
+    11,
+    8,
+    8,
+    9,
+    12,
+    9,
+    9,
+    11,
+    11,
+    4,
+    0
+  ],
+  "candidate_alias_records": 50,
+  "reference_candidate_counts": {
+    "exact": 475,
+    "unresolved": 26,
+    "layout_variant": 2,
+    "variant": 6
+  },
+  "exception_counts": {
+    "unresolved_see_also": 25,
+    "unresolved_alias": 1,
+    "alias_review": 6,
+    "possible_layout_hyphenation": 17,
+    "layout_variant": 2,
+    "nontrivial_alias": 2,
+    "typographical_correction": 1,
+    "title_variant": 6,
+    "malformed_reference_clause": 1
+  },
+  "source_preface": [
+    {
+      "page": 1,
+      "line": "Glossary",
+      "reason": "preface before first entry"
+    },
+    {
+      "page": 1,
+      "line": "Scrum uses many terms that are confusing, so we present this",
+      "reason": "preface before first entry"
+    },
+    {
+      "page": 1,
+      "line": "Dictionary, which contains terms that are found in the Scrum",
+      "reason": "preface before first entry"
+    },
+    {
+      "page": 1,
+      "line": "Guidethe Handbooks, and other sources. It is not a comprehensive",
+      "reason": "preface before first entry"
+    },
+    {
+      "page": 1,
+      "line": "list, but it’s a start.",
+      "reason": "preface before first entry"
+    }
+  ],
+  "excluded_running_lines": [
+    {
+      "page": 1,
+      "line": "1",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 1,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 2,
+      "line": "2",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 2,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 3,
+      "line": "3",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 3,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 4,
+      "line": "4",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 4,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 5,
+      "line": "5",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 5,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 6,
+      "line": "6",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 6,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 7,
+      "line": "7",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 7,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 8,
+      "line": "8",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 8,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 9,
+      "line": "9",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 9,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 10,
+      "line": "10",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 10,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 11,
+      "line": "11",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 11,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 12,
+      "line": "12",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 12,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 13,
+      "line": "13",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 13,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 14,
+      "line": "14",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 14,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 15,
+      "line": "15",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 15,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 16,
+      "line": "16",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 16,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 17,
+      "line": "17",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 17,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 18,
+      "line": "18",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 18,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 19,
+      "line": "19",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 19,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 20,
+      "line": "20",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 20,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 21,
+      "line": "21",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 21,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 22,
+      "line": "22",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 22,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 23,
+      "line": "23",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 23,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 24,
+      "line": "24",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 24,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 25,
+      "line": "25",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 25,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 26,
+      "line": "26",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 26,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 27,
+      "line": "27",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 27,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 28,
+      "line": "28",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 28,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 29,
+      "line": "29",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 29,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 30,
+      "line": "30",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 30,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 31,
+      "line": "31",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 31,
+      "line": "Facilitating Improvement ◆ 3Back LLC",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 32,
+      "line": "32",
+      "reason": "running header/footer or page number"
+    },
+    {
+      "page": 32,
+      "line": "3Back LLC ◆ Scrum Mastering I",
+      "reason": "running header/footer or page number"
+    }
+  ],
+  "status": "mechanically recovered; editorial review pending",
+  "extractor": "PyMuPDF 1.26.7"
+}

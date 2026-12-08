@@ -1,0 +1,33 @@
+<aside class="dictionary-cta" aria-labelledby="dictionary-cta-heading">
+	<div>
+		<p class="eyebrow">Continue the work</p>
+		<h2 id="dictionary-cta-heading">Put the vocabulary to use.</h2>
+		<p>Build practical judgment through 3Back training or continue into the Recognized Scrum Guide program.</p>
+	</div>
+	<div class="actions">
+		<a class="button" href="/training/">Get training with 3Back</a>
+		<a class="secondary" href="/training/recognized-scrum-guide/">Explore the Scrum Guide program</a>
+	</div>
+</aside>
+
+<style>
+	.dictionary-cta { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(260px, .65fr); gap: 48px; align-items: center; margin-top: 64px; padding: 38px; border-top: 5px solid var(--amber); background: var(--charcoal); color: var(--paper); }
+	.dictionary-cta .eyebrow { margin-bottom: 10px; color: #ef9957; font-size: var(--type-caption); font-weight: var(--font-weight-bold); letter-spacing: var(--tracking-caption); text-transform: uppercase; }
+	.dictionary-cta h2 { margin-bottom: 12px; font-size: clamp(1.8rem, 3vw, 2.6rem); }
+	.dictionary-cta p:last-child { margin-bottom: 0; color: #c8ceca; }
+	.actions { display: grid; gap: 16px; justify-items: stretch; }
+	.actions .button { width: 100%; text-align: center; }
+	.actions .button:is(:hover, :focus-visible) {
+		background: white;
+		border-color: white;
+		color: var(--charcoal);
+		text-decoration: underline var(--amber) 2px;
+		text-underline-offset: 4px;
+		transform: none;
+	}
+	.secondary { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; padding: 12px 19px; border: 2px solid var(--paper); color: var(--paper); font-weight: var(--font-weight-bold); text-align: center; text-decoration: none; }
+	.secondary:hover { border-color: var(--amber); color: var(--amber); }
+	@media (max-width: 760px) {
+		.dictionary-cta { grid-template-columns: 1fr; gap: 28px; margin-top: 48px; padding: 28px 24px; }
+	}
+</style>

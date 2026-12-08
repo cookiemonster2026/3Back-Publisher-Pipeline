@@ -1,4 +1,5 @@
 import { acceptanceSnapshots } from "../data/acceptance-snapshots.js";
+import { createScrumDictionarySeoEntries } from "../data/scrum-dictionary.mjs";
 import { publishedTalesStrips } from "../data/tales-of-the-grip.mjs";
 // @ts-check
 
@@ -137,6 +138,7 @@ export const STAFF_DOCS = [
 /** @type {Readonly<Record<string, SeoMetadata>>} */
 export const pageSeo = Object.freeze({
 	...Object.fromEntries(STAFF_DOCS.map(({path,label,title}) => [path, {status: "complete", path, title: title ?? `${label} | 3Back`, description: `${label}. Staff reading copy for 3Back.`, indexability: "noindex, nofollow", social: {title: title ?? `${label} | 3Back`, description: `${label}. Staff reading copy for 3Back.`, type: "website"}}])),
+	...createScrumDictionarySeoEntries(SITE_ORIGIN),
 	"/papers/how-3back-approaches-learning": {
 	  "status": "complete",
 	  "path": "/papers/how-3back-approaches-learning",
@@ -2128,6 +2130,7 @@ export function normalizePath(pathname) {
 /** @param {string} pathname */
 export function canonicalUrl(pathname) {
 	const normalizedPath = normalizePath(pathname);
+	if (normalizedPath === "/scrum-dictionary" || normalizedPath.startsWith("/scrum-dictionary/")) return `${SITE_ORIGIN}${normalizedPath}/`;
 	if (normalizedPath === "/training/scaling-scrum-with-scrum" || normalizedPath === "/training/recognized-scrum-guide" || normalizedPath === "/training/scrum-mastering-1" || normalizedPath === "/training/scrum-mastering-2" || normalizedPath === "/training/scrum-mastering-3" || normalizedPath === "/training/product-ownership-1" || normalizedPath === "/training/product-ownership-2" || normalizedPath === "/training/product-ownership-3") return `${SITE_ORIGIN}${normalizedPath}/`;
 	return pathname === "/" ? `${SITE_ORIGIN}/` : `${SITE_ORIGIN}${pathname}`;
 }
