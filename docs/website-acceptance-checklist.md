@@ -209,14 +209,13 @@ Promoted at Accept from the staff-docs, Product Ownership I, Product Ownership I
 | 838 | Affected | Agent | Strip 202, Virtual Product Training for Customers, has a live permanent page dated September 20, 2026 whose complete artwork matches the approved source; its public image is the same 1600 by 2400 artwork. | Open `https://3back.com/tales-of-the-grip/virtual-product-training-for-customers/`, compare every panel and line of text with the approved source, and inspect `https://3back.com/social/tales-of-the-grip/virtual-product-training-for-customers.png`. |
 | 839 | Affected | Agent | Be Brief page renders the approved title, subtitle, byline, introduction, illustration, caption and direct PDF action without gating. | Open <https://3back.com/papers/be-brief-be-bright-begone>, compare the visible content with the approved package, and activate the direct PDF download. |
 | 840 | Affected | Agent | Bottleneck page renders the approved title, subtitle, byline, selected illustration and direct PDF action without gating. | Open <https://3back.com/papers/the-new-new-product-bottleneck-is-control>, compare the visible content with the approved package, and activate the direct PDF download. |
-
-Promoted at Accept from Two Papers suite `2026-12-03-1610`: increment 002 → standing 839 and increment 003 → standing 840.
-
 | 841 | Affected | Agent | The Scrum Dictionary home opening and domain boundary match the approved copy. | Open <https://3back.com/scrum-dictionary/> and compare the opening through the Recognized Scrum Guide program link with the approved homepage copy. |
 | 842 | Affected | Agent | The Scrum Dictionary source PDF is served unchanged and ungated. | Open <https://3back.com/downloads/3back-scrum-dictionary-source.pdf>. Verify 32 pages and SHA-256 `bfb627848fe5e387f1136e8d720b7aec6f91451f20c6c24d4903fd5ea4608678`. |
 | 843 | Affected | Agent | The Scrum Dictionary home SEO and structured data match the approved manifest. | Open <https://3back.com/scrum-dictionary/> and inspect the title, description, canonical, robots, social metadata, and JSON-LD. |
 | 844 | Affected | Agent | The production sitemap contains all and only the approved indexable Scrum Dictionary canonical URLs. | Open <https://3back.com/sitemap-index.xml> and compare the dictionary URLs in the referenced sitemap with the final route manifest. |
 | 845 | Affected | Agent | The mobile Scrum Dictionary index is readable and keyboard-operable. | Open <https://3back.com/scrum-dictionary/index/> at 390px and 320px. Exercise letter anchors, filtering, Clear, and term links by keyboard. |
+
+Promoted at Accept from Two Papers suite `2026-12-03-1610`: increment 002 → standing 839 and increment 003 → standing 840.
 
 Promoted at Accept from Scrum Dictionary suite `2026-12-08-1051`: increment 001 → standing 841, 014 → 842, 019 → 843, 022 → 844, and 024 → 845.
 
