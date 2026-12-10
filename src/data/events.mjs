@@ -1,17 +1,6 @@
 export const events = [
 	{
 		"month": "December 2026",
-		"course": "Scrum Better with Kanban",
-		"seal": {
-			"src": "/assets/events/ku-certified-training-seal.png",
-			"alt": "Kanban University Certified Kanban Training seal"
-		},
-		"date": "Dec 12",
-		"days": "Sat",
-		"url": "https://event.3back.com/scrum-better-with-kanban-december-12"
-	},
-	{
-		"month": "December 2026",
 		"course": "Certified ScrumMaster®",
 		"mark": "(CSM®)",
 		"seal": {
