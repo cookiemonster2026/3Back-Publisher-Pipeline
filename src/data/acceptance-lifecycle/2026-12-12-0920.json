@@ -3,5 +3,28 @@
   "suiteId": "2026-12-12-0920",
   "builder": "Codex Builder",
   "createdAt": "2026-12-12T09:20:05.270-06:00",
-  "events": []
+  "events": [
+    {
+      "type": "release-prepared",
+      "at": "2026-12-12T16:32:53.370Z",
+      "actor": "Codex Builder",
+      "approximate": true
+    },
+    {
+      "type": "accepted",
+      "at": "2026-12-12T16:32:53.370Z",
+      "actor": "Codex Builder",
+      "humanApproval": "Douglas Shimp authorizes human Pass 001–017, accepts and closes this increment with no recorded reviewer handoff or completed independent review. Substack destinations 008 and 015 returned HTTP 403 and remain externally unverified. Promote 001 to 846 and consolidate 008 and 015 into 847. Approve the specified regression cleanup.",
+      "standingPlus": [
+        {
+          "from": "001",
+          "to": "846"
+        },
+        {
+          "from": "008",
+          "to": "847"
+        }
+      ]
+    }
+  ]
 }

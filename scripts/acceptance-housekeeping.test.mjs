@@ -12,7 +12,7 @@ import {
 } from "./validate-acceptance-housekeeping.mjs";
 
 test("rejects checklist ids missing from the acceptance classifications", () => {
-  assert.throws(() => assertChecklistLiveItems("| 846 | Affected | Agent | Test | Test |\n| 847 | Affected | Agent | Test | Test |", LIVE_ITEMS, PROCESS_ITEMS, RETIRED_ITEMS), /Checklist contains 846, 847, but LIVE_ITEMS does not\./);
+  assert.throws(() => assertChecklistLiveItems("| 898 | Affected | Agent | Test | Test |\n| 899 | Affected | Agent | Test | Test |", LIVE_ITEMS, PROCESS_ITEMS, RETIRED_ITEMS), /Checklist contains 898, 899, but LIVE_ITEMS does not\./);
   const currentChecklist = fs.readFileSync(resolve(import.meta.dirname, "../docs/website-acceptance-checklist.md"), "utf8");
   assert.doesNotThrow(() => assertChecklistLiveItems(currentChecklist, LIVE_ITEMS, PROCESS_ITEMS, RETIRED_ITEMS));
 });

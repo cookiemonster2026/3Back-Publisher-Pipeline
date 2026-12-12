@@ -161,10 +161,10 @@ acceptanceSnapshots.push({
   "label": "December 12, 2026",
   "path": "/docs/acceptance-results/2026-12-12-0920/",
   "createdAt": "2026-12-12T09:20:05.270-06:00",
-  "milestoneCompletedAt": null,
-  "description": "Simplify Ideas and add two Operational Grip papers",
+  "milestoneCompletedAt": "2026-12-12T16:32:53.370Z",
+  "description": "Simplify Ideas and publish two Operational Grip papers",
   "releaseNotes": {
-    "summary": "This local increment simplifies Ideas to Articles and Books, adds two first-party Operational Grip paper pages with direct PDFs and Substack discussion links, and adds approved Article metadata and social artwork. Scope excludes the homepage, forms, shared redesign, external publishing, workflow changes, release, review, acceptance, and closeout.",
+    "summary": "This increment simplifies Ideas to Articles and Books, publishes two first-party Operational Grip paper pages with direct PDFs and Substack discussion links, and adds approved Article metadata and social artwork. Douglas Shimp authorized human Pass for increment 001–017 and accepted and closed the suite. The original 17 unverified records remain intact. No reviewer handoff or completed independent review was recorded, so Reviewed remains unset. For 008 and 015, the supplied href matched but HTTP 403 prevented external destination verification; Douglas accepted that limitation. + 001 → 846. + 008 and + 015 → 847. Scope excludes the homepage, forms, shared redesign, workflow changes, and direct Cloudflare deployment.",
     "items": [
       {
         "text": "Simplified Ideas to the approved Articles and Books lists.",
@@ -201,7 +201,7 @@ acceptanceSnapshots.push({
   "builtAt": null,
   "deployedAt": null,
   "reviewedAt": null,
-  "acceptedAt": null,
+  "acceptedAt": "2026-12-12T16:32:53.370Z",
   "judgedAt": null,
   "pushAt": null,
   "commitSha": null

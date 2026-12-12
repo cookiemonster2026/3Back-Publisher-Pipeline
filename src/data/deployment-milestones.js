@@ -1,6 +1,7 @@
 import { reconstructedPushes } from "./reconstructed-pushes.js";
 
 export const deploymentMilestones = [
+	{completedAt: "2026-12-12T16:32:53.370Z", description: "Simplify Ideas and publish two Operational Grip papers"},
 	{completedAt: "2026-09-25T04:26:00.753Z", description: "Close approved 3Back surgical changes acceptance"},
 	{completedAt: "2026-09-20T22:43:27.6739044-05:00", description: "Rebuild Operational Grip introduction, PDF, and shared featured image"},
 	{
