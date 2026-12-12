@@ -1,9 +1,11 @@
 ---
 const currentPath = Astro.url.pathname;
 const normalizedPath = currentPath.replace(/\/+$/, "");
-const isNewIdeasPaper = normalizedPath === "/papers/be-brief-be-bright-begone"
-	|| normalizedPath === "/papers/the-new-new-product-bottleneck-is-control";
-const ideasCurrent = normalizedPath === "/ideas" ? "page" : isNewIdeasPaper ? "location" : undefined;
+const isIdeasPaper = normalizedPath === "/papers/be-brief-be-bright-begone"
+	|| normalizedPath === "/papers/the-new-new-product-bottleneck-is-control"
+	|| normalizedPath === "/papers/the-erosion-of-accountability"
+	|| normalizedPath === "/papers/the-essence-of-operational-grip";
+const ideasCurrent = normalizedPath === "/ideas" ? "page" : isIdeasPaper ? "location" : undefined;
 const isHomepage = currentPath === "/";
 const isDomainGuides = currentPath === "/domain-guides" || currentPath === "/domain-guides/";
 const isWhyDomainExpertise = currentPath === "/why-domain-expertise-matters" || currentPath === "/why-domain-expertise-matters/";

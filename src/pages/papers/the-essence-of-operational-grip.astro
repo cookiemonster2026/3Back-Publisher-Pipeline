@@ -1,0 +1,50 @@
+---
+import { Image } from "astro:assets";
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import { pageSeo } from "../../seo/registry.mjs";
+import illustration from "../../assets/papers/the-essence-of-operational-grip.webp";
+
+const metadata = pageSeo["/papers/the-essence-of-operational-grip"];
+---
+
+<SiteLayout metadata={metadata}>
+	<main id="main" class="paper-page">
+		<article class="reading" aria-labelledby="paper-title">
+			<header>
+				<p class="eyebrow">Paper</p>
+				<h1 id="paper-title">The Essence of Operational Grip</h1>
+				<p class="deck">When greater productivity comes at the expense of human judgment.</p>
+				<p class="byline">By Douglas Shimp</p>
+				<p class="introduction">As your organization becomes more productive, are your people developing the critical thinking skills your business depends on? Or are they becoming better at watching work being done?</p>
+				<a class="paper-download-button" href="/downloads/the-essence-of-operational-grip-v0.15.pdf" download>
+					Download paper (PDF)
+					<span class="download-arrow" aria-hidden="true">↓</span>
+				</a>
+				<p class="paper-discussion-link"><a href="https://douglasshimp.substack.com/p/the-essence-of-operational-grip?r=9i7fnu&utm_campaign=post&utm_medium=web">Read and discuss this paper on Substack</a></p>
+			</header>
+			<figure>
+				<Image src={illustration} alt="Spectators or Doers? A group watches while others work together over drawings at a table." layout="constrained" widths={[320, 640, 760, 1200, 1672]} sizes="(max-width: 800px) calc(100vw - 32px), 760px" />
+			</figure>
+			<p class="paper-continuation"><a href="/operational-grip/">Explore Operational Grip</a></p>
+		</article>
+	</main>
+</SiteLayout>
+
+<style>
+	.paper-page { color: var(--charcoal); background: var(--paper); }
+	.reading { width: min(760px, var(--shell)); margin-inline: auto; padding-block: clamp(54px, 8vw, 92px); }
+	.eyebrow { margin-bottom: 18px; color: var(--amber-text); font-weight: var(--font-weight-bold); letter-spacing: .08em; text-transform: uppercase; }
+	.eyebrow::before { content: ""; display: block; width: 52px; height: 4px; margin-bottom: 20px; background: var(--amber); }
+	h1 { margin-bottom: 20px; font-size: clamp(2.4rem, 5vw, 4.25rem); line-height: 1.12; }
+	.deck { font-size: var(--type-lead); line-height: var(--leading-lead); font-weight: var(--font-weight-semibold); }
+	.byline { margin-block: 20px 12px; }
+	.introduction { max-width: 66ch; margin-bottom: 18px; font-size: 1.125rem; line-height: 1.6; }
+	.paper-download-button { display: inline-flex; align-items: center; gap: 24px; min-height: 50px; padding: 11px 18px; border: 2px solid var(--amber); color: var(--charcoal); font-weight: var(--font-weight-bold); line-height: 1.25; text-decoration: none; }
+	.paper-download-button:hover, .paper-download-button:focus-visible { background: var(--amber); color: var(--charcoal); }
+	.paper-download-button:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+	.paper-discussion-link { margin-top: 12px; }
+	.download-arrow { font-size: 1.25rem; }
+	figure { margin: 36px 0 0; }
+	figure img { display: block; width: 100%; height: auto; }
+	.paper-continuation { margin-top: 18px; font-weight: var(--font-weight-bold); }
+</style>

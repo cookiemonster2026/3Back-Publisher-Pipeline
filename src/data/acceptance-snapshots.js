@@ -153,3 +153,56 @@ acceptanceSnapshots.push({
   "pushAt": null,
   "commitSha": null
 });
+
+acceptanceSnapshots.push({
+  "id": "2026-12-12-0920",
+  "taskId": "903fcedc-eb6e-4136-8379-26d2eaa04120",
+  "supersededBy": null,
+  "label": "December 12, 2026",
+  "path": "/docs/acceptance-results/2026-12-12-0920/",
+  "createdAt": "2026-12-12T09:20:05.270-06:00",
+  "milestoneCompletedAt": null,
+  "description": "Simplify Ideas and add two Operational Grip papers",
+  "releaseNotes": {
+    "summary": "This local increment simplifies Ideas to Articles and Books, adds two first-party Operational Grip paper pages with direct PDFs and Substack discussion links, and adds approved Article metadata and social artwork. Scope excludes the homepage, forms, shared redesign, external publishing, workflow changes, release, review, acceptance, and closeout.",
+    "items": [
+      {
+        "text": "Simplified Ideas to the approved Articles and Books lists.",
+        "links": [
+          {"label": "Ideas URL", "href": "https://3back.com/ideas/"}
+        ]
+      },
+      {
+        "text": "Added The Erosion of Accountability.",
+        "files": [
+          "the-erosion-of-accountability-v1.9.pdf",
+          "the-erosion-of-accountability.webp"
+        ],
+        "links": [
+          {"label": "Paper URL", "href": "https://3back.com/papers/the-erosion-of-accountability/"},
+          {"label": "Public PDF URL", "href": "https://3back.com/downloads/the-erosion-of-accountability-v1.9.pdf"},
+          {"label": "Public social image URL", "href": "https://3back.com/social/the-erosion-of-accountability.webp"}
+        ]
+      },
+      {
+        "text": "Added The Essence of Operational Grip.",
+        "files": [
+          "the-essence-of-operational-grip-v0.15.pdf",
+          "the-essence-of-operational-grip.webp"
+        ],
+        "links": [
+          {"label": "Paper URL", "href": "https://3back.com/papers/the-essence-of-operational-grip/"},
+          {"label": "Public PDF URL", "href": "https://3back.com/downloads/the-essence-of-operational-grip-v0.15.pdf"},
+          {"label": "Public social image URL", "href": "https://3back.com/social/the-essence-of-operational-grip.webp"}
+        ]
+      }
+    ]
+  },
+  "builtAt": null,
+  "deployedAt": null,
+  "reviewedAt": null,
+  "acceptedAt": null,
+  "judgedAt": null,
+  "pushAt": null,
+  "commitSha": null
+});
