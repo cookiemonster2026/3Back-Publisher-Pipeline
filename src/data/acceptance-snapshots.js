@@ -206,3 +206,48 @@ acceptanceSnapshots.push({
   "pushAt": null,
   "commitSha": null
 });
+
+acceptanceSnapshots.push({
+  "id": "2026-12-14-2118",
+  "taskId": "3847e551-9ab5-4574-a23f-dd6d1849fbed",
+  "supersededBy": null,
+  "label": "December 14, 2026",
+  "path": "/docs/acceptance-results/2026-12-14-2118/",
+  "createdAt": "2026-12-14T21:18:26-06:00",
+  "milestoneCompletedAt": null,
+  "description": "Update shared navigation and course access",
+  "releaseNotes": {
+    "summary": "This increment gives public pages one shared three-link header, adds restrained Course Access to desktop and mobile navigation, changes the homepage engagement eyebrow to How We Engage, and removes the redundant See ways to engage hero link so 3Back at a Glance becomes the single secondary hero action. Existing page-specific conversation labels and inquiry destinations remain intact. Scope excludes footer, forms, SEO, routes, assets, global styling, dependencies, and production release. Supplied sources: 3Back-Navigation-Build-Package-v1.md and 3Back-Navigation-Build-Prompt.md.",
+    "items": [
+      {
+        "text": "Standardized the shared public header on Operational Grip, How We Engage, and Ideas.",
+        "links": [
+          {"label": "Homepage", "href": "https://3back.com/"},
+          {"label": "Operational Grip", "href": "https://3back.com/operational-grip/"},
+          {"label": "Ideas", "href": "https://3back.com/ideas/"}
+        ]
+      },
+      {
+        "text": "Added plain secondary Course Access in the desktop and mobile header while preserving the amber conversation action and inquiry variants.",
+        "links": [
+          {"label": "Course Access", "href": "https://path.3back.com/"},
+          {"label": "Domain Guides inquiry specimen", "href": "https://3back.com/domain-guides/"}
+        ]
+      },
+      {
+        "text": "Removed the redundant See ways to engage hero link and elevated 3Back at a Glance as the hero's single secondary action.",
+        "links": [
+          {"label": "Homepage", "href": "https://3back.com/"},
+          {"label": "3Back at a Glance PDF", "href": "https://3back.com/downloads/3back-at-a-glance.pdf"}
+        ]
+      }
+    ]
+  },
+  "builtAt": null,
+  "deployedAt": null,
+  "reviewedAt": null,
+  "acceptedAt": null,
+  "judgedAt": null,
+  "pushAt": null,
+  "commitSha": null
+});

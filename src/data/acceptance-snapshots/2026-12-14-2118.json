@@ -1,0 +1,121 @@
+{
+  "records": [
+    {
+      "item": "001",
+      "condition": "The shared header presents the approved primary links in order.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/",
+      "checkedAt": "2026-12-14T21:18:26-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-14-2118"
+    },
+    {
+      "item": "002",
+      "condition": "How We Engage returns inner pages to the unobscured homepage section.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/operational-grip/",
+      "checkedAt": "2026-12-14T21:18:26-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-14-2118"
+    },
+    {
+      "item": "003",
+      "condition": "Ideas exposes a non-color current-location indication.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/ideas/",
+      "checkedAt": "2026-12-14T21:18:26-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-14-2118"
+    },
+    {
+      "item": "004",
+      "condition": "Desktop separators stay subdued and preserve header hierarchy.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/",
+      "checkedAt": "2026-12-14T21:18:26-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-14-2118"
+    },
+    {
+      "item": "005",
+      "condition": "Desktop Course Access is plain secondary text with the approved destination.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/",
+      "checkedAt": "2026-12-14T21:18:26-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-14-2118"
+    },
+    {
+      "item": "006",
+      "condition": "Mobile navigation includes the same primary links and functional Course Access.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/",
+      "checkedAt": "2026-12-14T21:18:26-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-14-2118"
+    },
+    {
+      "item": "007",
+      "condition": "The engagement eyebrow uses the approved wording.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/#engage",
+      "checkedAt": "2026-12-14T21:18:26-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-14-2118"
+    },
+    {
+      "item": "008",
+      "condition": "Existing inquiry header variants remain intact.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/domain-guides/",
+      "checkedAt": "2026-12-14T21:18:26-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "New increment. Independent live review is pending.",
+      "suiteId": "2026-12-14-2118"
+    },
+    {
+      "item": "009",
+      "condition": "The hero presents one concise primary assessment action and one distinct secondary overview action.",
+      "status": "unverified",
+      "environment": "production",
+      "url": "https://3back.com/",
+      "checkedAt": "2026-12-14T21:35:08-06:00",
+      "reviewer": "Codex Builder",
+      "reviewerType": "agent",
+      "reason": "changed",
+      "evidence": "Iteration requested by Douglas. Independent live review is pending.",
+      "suiteId": "2026-12-14-2118"
+    }
+  ]
+}

@@ -7,6 +7,7 @@ const isIdeasPaper = normalizedPath === "/papers/be-brief-be-bright-begone"
 	|| normalizedPath === "/papers/the-essence-of-operational-grip";
 const ideasCurrent = normalizedPath === "/ideas" ? "page" : isIdeasPaper ? "location" : undefined;
 const isHomepage = currentPath === "/";
+const engageHref = isHomepage ? "#engage" : "/#engage";
 const isDomainGuides = currentPath === "/domain-guides" || currentPath === "/domain-guides/";
 const isWhyDomainExpertise = currentPath === "/why-domain-expertise-matters" || currentPath === "/why-domain-expertise-matters/";
 const isCsm = currentPath === "/certified-scrummaster-training" || currentPath === "/certified-scrummaster-training/";
@@ -55,14 +56,15 @@ const conversationLabel = isConversationFunnel ? "Start this conversation" : "St
 		</a>
 
 		<nav class="desktop-nav" aria-label="Primary navigation">
-			<a href="/operational-grip/" aria-current={currentPath === "/operational-grip/" ? "page" : undefined}>Operational Grip</a>
-			{isHomepage ? <a href="#engage">How to engage</a> : <>
-            <a href="/ideas/" aria-current={ideasCurrent}>Ideas</a>
-            <a href="/about-us" aria-current={currentPath === "/about-us" ? "page" : undefined}>About</a>
-          </>}
+			<a href="/operational-grip/" aria-current={normalizedPath === "/operational-grip" ? "page" : undefined}>Operational Grip</a>
+			<a href={engageHref}>How We Engage</a>
+			<a href="/ideas/" aria-current={ideasCurrent}>Ideas</a>
 		</nav>
 
-		<a class="button button-small" href={conversationHref} aria-current={currentPath === "/contact/" ? "page" : undefined}>{conversationLabel}</a>
+		<div class="header-actions">
+			<a class="course-access" href="https://path.3back.com/">Course Access</a>
+			<a class="button button-small" href={conversationHref} aria-current={normalizedPath === "/contact" ? "page" : undefined}>{conversationLabel}</a>
+		</div>
 
 		<button
 			class="menu-toggle"
@@ -75,12 +77,11 @@ const conversationLabel = isConversationFunnel ? "Start this conversation" : "St
 		</button>
 
 		<nav id="mobile-navigation" class="mobile-nav" aria-label="Mobile navigation" hidden>
-			<a href="/operational-grip/" aria-current={currentPath === "/operational-grip/" ? "page" : undefined}>Operational Grip</a>
-			{isHomepage ? <a href="#engage">How to engage</a> : <>
-            <a href="/ideas/" aria-current={ideasCurrent}>Ideas</a>
-            <a href="/about-us" aria-current={currentPath === "/about-us" ? "page" : undefined}>About</a>
-          </>}
-			<a class="button button-small" href={conversationHref} aria-current={currentPath === "/contact/" ? "page" : undefined}>{conversationLabel}</a>
+			<a href="/operational-grip/" aria-current={normalizedPath === "/operational-grip" ? "page" : undefined}>Operational Grip</a>
+			<a href={engageHref}>How We Engage</a>
+			<a href="/ideas/" aria-current={ideasCurrent}>Ideas</a>
+			<a class="mobile-course-access" href="https://path.3back.com/">Course Access</a>
+			<a class="button button-small" href={conversationHref} aria-current={normalizedPath === "/contact" ? "page" : undefined}>{conversationLabel}</a>
 		</nav>
 	</div>
 </header>
@@ -133,23 +134,27 @@ const conversationLabel = isConversationFunnel ? "Start this conversation" : "St
 
 <style>
 	.site-header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--paper) 94%, transparent); border-bottom: 1px solid var(--rule); backdrop-filter: blur(12px); }
-	.header-inner { position: relative; min-height: 86px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 36px; }
+	.header-inner { position: relative; min-height: 86px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(20px, 2.5vw, 36px); }
 	.wordmark { font-size: 1.75rem; font-weight: var(--font-weight-heavy); letter-spacing: -0.035em; line-height: 1; }
 	.wordmark span { color: var(--amber); }
 	.brand-lockup { color: inherit; text-decoration: none; }
 	.descriptor { margin-top: 7px; color: var(--text-secondary); font-size: 0.625rem; font-weight: var(--font-weight-bold); letter-spacing: var(--tracking-caption); text-transform: uppercase; }
-	.desktop-nav { display: flex; justify-content: center; gap: clamp(14px, 2.2vw, 34px); color: var(--text-primary); font-size: var(--type-nav); font-weight: var(--font-weight-semibold); letter-spacing: var(--tracking-nav); }
+	.desktop-nav { display: flex; justify-content: center; align-items: center; gap: 0; color: var(--text-primary); font-size: var(--type-nav); font-weight: var(--font-weight-semibold); letter-spacing: var(--tracking-nav); }
 	.desktop-nav a, .desktop-nav span { white-space: nowrap; }
-	.desktop-nav a { text-decoration: none; }
+	.desktop-nav a { padding-inline: clamp(12px, 1.5vw, 22px); text-decoration: none; }
+	.desktop-nav a + a { border-left: 1px solid var(--rule); }
 	.desktop-nav a:hover { color: var(--charcoal); text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 2px; text-underline-offset: 6px; }
 	.desktop-nav a:is([aria-current="page"], [aria-current="location"]) { text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+	.header-actions { display: grid; justify-items: end; gap: 5px; }
+	.course-access { color: var(--text-secondary); font-size: 0.875rem; line-height: 1.2; text-decoration: none; }
+	.course-access:hover { color: var(--charcoal); text-decoration: underline; text-underline-offset: 4px; }
 	.button-small { min-height: 44px; padding: 8px 14px; font-size: var(--type-nav); }
 	.menu-toggle, .mobile-nav { display: none; }
 
 	@media (max-width: 1000px) {
 		.desktop-nav { display: none; }
 		.header-inner { grid-template-columns: 1fr auto; }
-		.header-inner > .button { display: none; }
+		.header-actions { display: none; }
 		.menu-toggle { min-height: 44px; display: inline-flex; align-items: center; gap: 9px; padding: 8px 11px; border: 2px solid var(--charcoal); background: transparent; color: var(--charcoal); font-size: var(--type-nav); font-weight: var(--font-weight-semibold); }
 		.menu-icon { width: 19px; display: grid; gap: 4px; }
 		.menu-icon span { display: block; height: 2px; background: currentColor; }
@@ -158,6 +163,8 @@ const conversationLabel = isConversationFunnel ? "Start this conversation" : "St
 		.mobile-nav[hidden] { display: none; }
 		.mobile-nav > a:not(.button), .mobile-nav > span { min-height: 45px; display: flex; align-items: center; padding: 9px 10px; border-bottom: 1px solid var(--rule); color: var(--text-primary); font-size: var(--type-nav); font-weight: var(--font-weight-semibold); text-decoration: none; }
 		.mobile-nav > span { color: var(--slate); }
+		.mobile-nav > a.mobile-course-access:not(.button) { color: var(--text-secondary); font-size: 0.875rem; font-weight: var(--font-weight-regular); }
+		.mobile-nav > a:not(.button):hover { color: var(--charcoal); text-decoration: underline; text-decoration-color: var(--amber); text-underline-offset: 4px; }
 		.mobile-nav > a:is([aria-current="page"], [aria-current="location"]):not(.button) { border-left: 3px solid var(--amber); }
 		.mobile-nav .button { margin-top: 12px; }
 		.menu-toggle:focus-visible, .mobile-nav a:focus-visible, .brand-lockup:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }

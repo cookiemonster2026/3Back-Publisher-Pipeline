@@ -21,12 +21,11 @@ const latestPreview = talesStripHomepagePreviews[latestStrip.slug];
 
         <div class="hero-actions">
           <div class="grip-action">
-            <a class="button primary" href="/grip-check/" aria-describedby="grip-duration">Check your grip <span class="link-arrow" aria-hidden="true">↗</span></a>
-            <p id="grip-duration">About 7 minutes · Get your scores</p>
+            <a class="button primary" href="/grip-check/" aria-describedby="grip-duration">Check your grip score <span class="link-arrow" aria-hidden="true">↗</span></a>
+            <p id="grip-duration">About 7 minutes</p>
           </div>
           <div class="hero-links">
-            <a class="text-link" href="#engage"><span class="link-label">See ways to engage</span><span class="link-arrow" aria-hidden="true">↓</span></a>
-            <a class="text-link" href="/downloads/3back-at-a-glance.pdf" download><span class="link-arrow" aria-hidden="true">↓</span><span class="link-label">3Back at a Glance (PDF)</span></a>
+            <a class="text-link" href="/downloads/3back-at-a-glance.pdf" download><span class="link-label">3Back at a Glance (PDF)</span><span class="link-arrow" aria-hidden="true">↓</span></a>
           </div>
         </div>
       </div>
@@ -99,7 +98,7 @@ const latestPreview = talesStripHomepagePreviews[latestStrip.slug];
 
     <section class="engage" id="engage" aria-labelledby="engage-title">
       <div class="engage-heading">
-        <p class="eyebrow">How to engage</p>
+        <p class="eyebrow">How We Engage</p>
         <h2 id="engage-title">One problem.<br>Three ways to engage.</h2>
       </div>
 
@@ -309,10 +308,11 @@ h1 { margin-bottom: 22px; }
 }
 @media (max-width: 680px) {
   .ideas-cards { grid-template-columns: 1fr; }
-  .hero-links { margin-top: 0; }
+  .hero-links { align-items: center; margin-top: 0; }
   .hero { min-height: auto; padding-top: 62px; }
   .hero-thesis { font-size: 1.45rem; }
-  .hero-actions { align-items: flex-start; flex-direction: column; }
+  .hero-actions { align-items: stretch; flex-direction: column; width: fit-content; }
+  .grip-action { display: flex; flex-direction: column; align-items: center; }
   .selection-card { width: calc(100% - 7px); box-shadow: 7px 7px 0 var(--amber); padding: 24px 16px; }
   .team-line { grid-template-columns: 1fr; }
   .grip-signals { grid-template-columns: 1fr; }

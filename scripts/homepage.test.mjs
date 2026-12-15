@@ -10,6 +10,8 @@ const home = html('');
 const main = home.match(/<main\b[\s\S]*?<\/main>/)[0];
 const links = markup => [...markup.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].map(([,href,body])=>({href,body}));
 const nav = markup => markup.match(/<nav\b[^>]*class="desktop-nav"[\s\S]*?<\/nav>/)[0];
+const mobileNav = markup => markup.match(/<nav\b[^>]*class="mobile-nav"[\s\S]*?<\/nav>/)[0];
+const header = markup => markup.match(/<header\b[\s\S]*?<\/header>/)[0];
 const footer = markup => markup.match(/<footer\b[\s\S]*?<\/footer>/)[0];
 const text = markup => markup.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
 
@@ -28,11 +30,12 @@ test('five homepage sections retain the approved reading order', () => {
 
 test('homepage actions use destination-specific decorative arrows', () => {
  for(const {href,body} of links(main)) {
-  const expected=href.startsWith('#')?'↓':['/grip-check/','/workshops/','/domain-guides/','/contact/'].includes(href)?'↗':'→';
+  const expected=href.startsWith('#')||href.endsWith('.pdf')?'↓':['/grip-check/','/workshops/','/domain-guides/','/contact/'].includes(href)?'↗':'→';
   assert.match(body,new RegExp(`<span[^>]*aria-hidden="true"[^>]*>${expected}<\\/span>`),href);
  }
  const hero=main.match(/<section\b[^>]*class="hero"[\s\S]*?<\/section>/)[0];
- assert.deepEqual(links(hero).map(l=>l.href),['/grip-check/','#engage','#why-3back']);
+ assert.deepEqual(links(hero).map(l=>l.href),['/grip-check/','/downloads/3back-at-a-glance.pdf','#why-3back']);
+ assert.ok(!text(hero).includes('See ways to engage'));
  for(const id of ['engage','why-3back','grip']) assert.equal((main.match(new RegExp(`id="${id}"`,'g'))||[]).length,1);
 });
 
@@ -44,7 +47,9 @@ test('engagement rows lead to three different services', () => {
 });
 
 test('approved service statement and assessment note replace the diagnostic question', () => {
- assert.ok(text(main).includes('About 7 minutes · Get your scores'));
+ assert.ok(text(main).includes('Check your grip score'));
+ assert.ok(text(main).includes('About 7 minutes'));
+ assert.ok(!text(main).includes('Get your scores'));
  assert.match(main,/aria-describedby="grip-duration"/);
  assert.ok(!main.includes('pressure-question'));
  assert.ok(!main.includes('team-icons'));
@@ -72,11 +77,16 @@ test('signals and domain-guided diagram labels remain live text', () => {
  for(const label of ['Possibilities','Outcomes']) assert.match(main,new RegExp(`class="outer-label[^>]*>${label}<\\/span>`));
 });
 
-test('homepage header changes do not leak into inner-page navigation', () => {
- assert.deepEqual(links(nav(home)).map(l=>l.href),['/operational-grip/','#engage']);
- for(const route of ['about-us/','domain-guides/','training/product-ownership-3/']) {
-  assert.deepEqual(links(nav(html(route))).map(l=>l.href),['/operational-grip/','/ideas/','/about-us']);
+test('shared header uses the approved navigation and secondary course access', () => {
+ for(const route of ['','operational-grip/','ideas/','domain-guides/','training/product-ownership-3/']) {
+  const markup=html(route);
+  const expectedEngage=route===''?'#engage':'/#engage';
+  assert.deepEqual(links(nav(markup)).map(l=>l.href),['/operational-grip/',expectedEngage,'/ideas/']);
+  assert.deepEqual(links(mobileNav(markup)).slice(0,4).map(l=>l.href),['/operational-grip/',expectedEngage,'/ideas/','https://path.3back.com/']);
+  assert.equal((links(header(markup)).filter(l=>l.href==='https://path.3back.com/')).length,2);
+  assert.ok(!text(header(markup)).includes('About'));
  }
+ assert.ok(text(main).includes('How We Engage'));
 });
 
 test('shared footer preserves approved groups and the PO3 exception', () => {
