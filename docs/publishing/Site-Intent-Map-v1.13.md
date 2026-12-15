@@ -1,9 +1,9 @@
 # 3Back Site Intent Map
 
-**Version:** 1.15
-**Date:** 2026-12-08
-**Scope:** Record the Scrum Dictionary routes and Learn footer link at acceptance.
-**Acceptance:** Scrum Dictionary suite `2026-12-08-1051`.
+**Version:** 1.16
+**Date:** 2026-12-14
+**Scope:** Record the accepted shared navigation and simplified homepage actions.
+**Acceptance:** Shared-navigation suite `2026-12-14-2118`.
 **Twin to:** Technical Manifest (`docs/publishing/technical-manifest.md`)
 **Update rule:** Increment version on material change.
 
@@ -26,14 +26,15 @@ Primary brand idea online: **Operational Grip**.
 | Item | Intent |
 |---|---|
 | Operational Grip | Path into the core idea |
+| How We Engage | Homepage engagement choices; `#engage` on the homepage and `/#engage` elsewhere |
 | Ideas | Written-work hub (papers, posts, books) |
-| About | Who is behind 3Back |
+| Course Access | Quiet secondary utility link → `https://path.3back.com/` |
 | Start a Conversation | Default commercial contact action → `/contact/` |
 | Start this conversation | Exception on pages that already have a live inquiry form, or a designated sibling form. Points at that form. Do not send the reader to `/contact/` from the header on those pages. |
 
 On 2026-09-13 the exception is live on `/domain-guides` → `#next-step`; `/why-domain-expertise-matters` → `/domain-guides/#next-step`; `/training/scrum-mastering-1` → `#sm1-private-inquiry`; `/training/scrum-mastering-2` → `#sm2-private-inquiry`; `/training/scrum-mastering-3` → `#sm3-private-inquiry`; `/training/product-ownership-1` → `#po1-private-inquiry`; `/training/product-ownership-2` → `#po2-private-inquiry`; `/training/product-ownership-3` → `#po3-private-inquiry`; `/training/scaling-scrum-with-scrum` → `#ssws-private-inquiry`; `/courses/scrum-for-teams` → `#sft-private-inquiry`; `/certified-scrummaster-training` and `/certified-scrum-product-owner-training` → `#private-course-request`. Footer Start a Conversation stays `/contact/` on every page.
 
-Homepage header variant: Operational Grip → `/operational-grip/`; How to engage → `#engage`. Inner-page navigation and conversation exceptions remain unchanged. Body arrows: ↗ engagement, → information, ↓ same-page.
+The shared header uses Operational Grip → `/operational-grip/`, How We Engage → `#engage` on the homepage or `/#engage` elsewhere, and Ideas → `/ideas/`. Course Access remains visually secondary. Conversation labels and inquiry-route exceptions remain page-specific. Body arrows: ↗ engagement, → information, ↓ same-page or download.
 
 ### Footer Explore
 
@@ -74,7 +75,7 @@ About, Reviews, Start a Conversation, Privacy Policy, Course Policy.
 |---|---|
 | **Purpose** | Establish team execution in the AI era, explain domain-guided selection, and offer bounded engagements without teaching the full model |
 | **Audience** | Executives and leaders accountable for organizational execution; operators who feel the problem before they have the language |
-| **Primary actions** | Check your grip → `/grip-check/`; See ways to engage → `#engage`. Operational Grip and Current Ideas offer deeper exploration. Header Start a Conversation remains `/contact/`. |
+| **Primary actions** | Check your grip score → `/grip-check/`; 3Back at a Glance → `/downloads/3back-at-a-glance.pdf`. Operational Grip and Current Ideas offer deeper exploration. Header Start a Conversation remains `/contact/`. |
 | **Indexability** | Complete; index, follow |
 | **Non-goals** | Not a course catalog; not a news wire; not a Scrum marketing home |
 

@@ -4,7 +4,7 @@ This file is the shared verification source for future website changes. It conta
 
 ## Acceptance Testing Readiness
 
-000 — Initialize: The Independent AI Reviewer reads Reviewer Agents.md and confirms readiness to perform according to its instructions. At each handoff the builder resets this item to R Review. The reviewer records Pass or Fail; on Fail, identifies the blocker and stops. This readiness result is separate from the 105 active live-site verdicts.
+000 — Initialize: The Independent AI Reviewer reads Reviewer Agents.md and confirms readiness to perform according to its instructions. At each handoff the builder resets this item to R Review. The reviewer records Pass or Fail; on Fail, identifies the blocker and stops. This readiness result is separate from the 108 active live-site verdicts.
 
 ## Governing sources
 
@@ -42,7 +42,7 @@ Run an `Affected` item when the requested or resulting diff could change its con
 
 ### Status on /docs/acceptance-testing
 
-Live colors apply to the 105 active live items. Twelve retired conditions remain in source history but are omitted from the current results view and score. Green and red are live verdicts on a known condition. Blue means a known condition needs a live look. J means human judgment is needed to proceed. The implementer may only mark blue. An outside reviewer marks green, red, or J. Douglas decides J. The surface map is a starting point, not a closed list. Last checked ignores blue and J.
+Live colors apply to the 108 active live items. Twelve retired conditions remain in source history but are omitted from the current results view and score. Green and red are live verdicts on a known condition. Blue means a known condition needs a live look. J means human judgment is needed to proceed. The implementer may only mark blue. An outside reviewer marks green, red, or J. Douglas decides J. The surface map is a starting point, not a closed list. Last checked ignores blue and J.
 
 Retirement authority: Douglas approved the replacement homepage, route-specific header and regrouped footer, and the conflicting-test revisions in task `01a0bba0-a8c0-73b3-866c-49c7ae602c95`, implemented September 20, 2026. Retire 304 and 704–707 without deleting their conditions or historical evidence. Replacement coverage is 309 and 709–715. Production typography and colors are invariants, not new design choices; 109 adds regression coverage. Item 308 covers the approved homepage arrow grammar.
 
@@ -217,12 +217,17 @@ Promoted at Accept from the staff-docs, Product Ownership I, Product Ownership I
 | 846 | Affected | Agent | Ideas lists all published articles and books assigned to the hub, each once with the correct destination and no unpublished placeholders. | Open <https://3back.com/ideas/>. Compare the rendered lists against approved published work independently of the index. Check titles, omissions, duplicates, intended destinations and links. |
 | 847 | Affected | Agent | Every paper offering a Substack discussion links to its corresponding published article. | From <https://3back.com/ideas/> follow each applicable paper’s discussion link. Compare the href to the approved URL and confirm the destination title. Include <https://3back.com/papers/the-erosion-of-accountability/> and <https://3back.com/papers/the-essence-of-operational-grip/>. Log access denials separately from broken links. An inaccessible destination requires review. |
 | 848 | Affected | Agent | Each published paper page matches its approved content, artwork and download terms. Papers approved for direct PDF access remain ungated. | Inspect title, subtitle, author, introduction, illustration and caption where supplied. Activate the PDF action and verify intended access. Include <https://3back.com/papers/be-brief-be-bright-begone>, <https://3back.com/papers/the-new-new-product-bottleneck-is-control> and both 847 specimens. Preserve intentional gates on other papers. Use 607–608 for document fidelity and layout. |
+| 849 | Affected | Agent | Desktop Course Access is plain secondary text with the approved destination. | Open <https://3back.com/> at a desktop width. Confirm Course Access sits above and right-aligned with Start a Conversation, has no icon, badge, background, arrow, or accent treatment, and opens <https://path.3back.com/>. |
+| 850 | Affected | Agent | How We Engage returns inner pages to the unobscured homepage section. | Open <https://3back.com/operational-grip/> and activate How We Engage. Expect <https://3back.com/#engage> with the engagement heading visible below the sticky header. |
+| 851 | Affected | Agent | The engagement eyebrow uses the approved wording. | Open <https://3back.com/#engage>. Expect the eyebrow How We Engage above “One problem. Three ways to engage.” |
 
 Promoted at Accept from Two Papers suite `2026-12-03-1610`: increment 002 → standing 839 and increment 003 → standing 840.
 
 Promoted at Accept from Scrum Dictionary suite `2026-12-08-1051`: increment 001 → standing 841, 014 → 842, 019 → 843, 022 → 844, and 024 → 845.
 
 Retired December 12, 2026 with Douglas Shimp’s approval in suite `2026-12-12-0920`: 716 into 711; 828 into 825; 836–838 into 826; and 839–840 into 848. Original conditions and verification text remain above as historical scope. Promoted at Accept from Ideas suite `2026-12-12-0920`: increment 001 → standing 846; increments 008 and 015 → standing 847.
+
+Promoted at Accept from shared-navigation suite `2026-12-14-2118`: increment 005 → standing 849, increment 002 → standing 850, and increment 007 → standing 851.
 
 ## Human visual and executive review
 

@@ -214,10 +214,10 @@ acceptanceSnapshots.push({
   "label": "December 14, 2026",
   "path": "/docs/acceptance-results/2026-12-14-2118/",
   "createdAt": "2026-12-14T21:18:26-06:00",
-  "milestoneCompletedAt": null,
-  "description": "Update shared navigation and course access",
+  "milestoneCompletedAt": "2026-12-15T03:57:00.013Z",
+  "description": "Standardize shared navigation and homepage actions",
   "releaseNotes": {
-    "summary": "This increment gives public pages one shared three-link header, adds restrained Course Access to desktop and mobile navigation, changes the homepage engagement eyebrow to How We Engage, and removes the redundant See ways to engage hero link so 3Back at a Glance becomes the single secondary hero action. Existing page-specific conversation labels and inquiry destinations remain intact. Scope excludes footer, forms, SEO, routes, assets, global styling, dependencies, and production release. Supplied sources: 3Back-Navigation-Build-Package-v1.md and 3Back-Navigation-Build-Prompt.md.",
+    "summary": "This increment gives public pages one shared three-link header, adds restrained Course Access to desktop and mobile navigation, changes the homepage engagement eyebrow to How We Engage, and simplifies the hero to Check your grip score plus 3Back at a Glance. Existing page-specific conversation labels and inquiry destinations remain intact. Douglas Shimp authorized Pass for Initialize and all nine increment tests, accepted the package, and promoted increment 005 to standing 849, 002 to 850, and 007 to 851. Supplied sources: 3Back-Navigation-Build-Package-v1.md and 3Back-Navigation-Build-Prompt.md.",
     "items": [
       {
         "text": "Standardized the shared public header on Operational Grip, How We Engage, and Ideas.",
@@ -246,7 +246,7 @@ acceptanceSnapshots.push({
   "builtAt": null,
   "deployedAt": null,
   "reviewedAt": null,
-  "acceptedAt": null,
+  "acceptedAt": "2026-12-15T03:57:00.013Z",
   "judgedAt": null,
   "pushAt": null,
   "commitSha": null
