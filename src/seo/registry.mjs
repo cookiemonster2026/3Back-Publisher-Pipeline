@@ -11,6 +11,12 @@ export const PRODUCTION_SEO_ENVIRONMENT = "production";
 const operationalGripPath = "/operational-grip";
 const operationalGripUrl = `${SITE_ORIGIN}${operationalGripPath}`;
 const organizationId = `${SITE_ORIGIN}/#organization`;
+const douglasShimpPath = "/team/doug-shimp";
+const douglasShimpUrl = `${SITE_ORIGIN}${douglasShimpPath}`;
+const douglasShimpPersonId = `${douglasShimpUrl}#person`;
+const douglasShimpLinkedInUrl = "https://www.linkedin.com/in/douglas-shimp/";
+const douglasShimpSubstackUrl = "https://douglasshimp.substack.com/";
+const douglasShimpAuthor = { "@type": "Person", "@id": douglasShimpPersonId, name: "Douglas Shimp", url: douglasShimpUrl };
 const organizationSameAs = [
 	"https://www.linkedin.com/company/3back-llc/",
 	"https://www.facebook.com/3back",
@@ -1487,7 +1493,7 @@ export const pageSeo = Object.freeze({
 			description: "How can leaders gain credit for solving a problem while weakening their organization’s ability to solve it? Douglas Shimp examines the loss of operational grip.",
 			url: canonicalUrl("/papers/borrowed-clarity"),
 			mainEntityOfPage: canonicalUrl("/papers/borrowed-clarity"),
-			author: { "@type": "Person", name: "Douglas Shimp" },
+			author: douglasShimpAuthor,
 			publisher: { "@id": organizationId },
 			isPartOf: { "@id": websiteId },
 			image: `${SITE_ORIGIN}/social/borrowed-clarity.webp`,
@@ -1518,7 +1524,7 @@ export const pageSeo = Object.freeze({
 			description: "When development outpaces understanding, accountability begins to erode. Examine how intellectual debt accumulates and weakens Operational Grip.",
 			url: canonicalUrl("/papers/the-erosion-of-accountability"),
 			mainEntityOfPage: canonicalUrl("/papers/the-erosion-of-accountability"),
-			author: { "@type": "Person", name: "Douglas Shimp" },
+			author: douglasShimpAuthor,
 			publisher: { "@id": organizationId },
 			isPartOf: { "@id": websiteId },
 			image: `${SITE_ORIGIN}/social/the-erosion-of-accountability.webp`,
@@ -1549,7 +1555,7 @@ export const pageSeo = Object.freeze({
 			description: "An organization can become more productive while its human capability deteriorates. AI can extend and accelerate the momentum of past performance.",
 			url: canonicalUrl("/papers/the-essence-of-operational-grip"),
 			mainEntityOfPage: canonicalUrl("/papers/the-essence-of-operational-grip"),
-			author: { "@type": "Person", name: "Douglas Shimp" },
+			author: douglasShimpAuthor,
 			publisher: { "@id": organizationId },
 			isPartOf: { "@id": websiteId },
 			image: `${SITE_ORIGIN}/social/the-essence-of-operational-grip.webp`,
@@ -1580,7 +1586,7 @@ export const pageSeo = Object.freeze({
 			description: "Engaging executives in decision-making within complex product development without losing Operational Grip.",
 			url: canonicalUrl("/papers/be-brief-be-bright-begone"),
 			mainEntityOfPage: canonicalUrl("/papers/be-brief-be-bright-begone"),
-			author: { "@type": "Person", name: "Douglas Shimp" },
+			author: douglasShimpAuthor,
 			publisher: { "@id": organizationId },
 			isPartOf: { "@id": websiteId },
 			image: `${SITE_ORIGIN}/social/be-brief-be-bright-begone.webp`,
@@ -1611,7 +1617,7 @@ export const pageSeo = Object.freeze({
 			description: "How AI shifts the constraint in product development from generating solutions to making decisions about them.",
 			url: canonicalUrl("/papers/the-new-new-product-bottleneck-is-control"),
 			mainEntityOfPage: canonicalUrl("/papers/the-new-new-product-bottleneck-is-control"),
-			author: { "@type": "Person", name: "Douglas Shimp" },
+			author: douglasShimpAuthor,
 			publisher: { "@id": organizationId },
 			isPartOf: { "@id": websiteId },
 			image: `${SITE_ORIGIN}/social/the-new-new-product-bottleneck-is-control.webp`,
@@ -1815,7 +1821,49 @@ export const pageSeo = Object.freeze({
 			],
 		},
 	},
-	"/team/doug-shimp": { status: "complete", path: "/team/doug-shimp", title: "Doug Shimp | 3Back", description: "Doug Shimp, founder of 3Back. Entrepreneur, systems thinker, and instructor focused on how teams actually execute.", indexability: "index, follow", social: { title: "Doug Shimp | 3Back", description: "Doug Shimp, founder of 3Back. Entrepreneur, systems thinker, and instructor focused on how teams actually execute.", type: "website" } },
+	"/team/doug-shimp": {
+		status: "complete",
+		path: douglasShimpPath,
+		title: "Douglas Shimp | 3Back",
+		description: "Douglas Shimp, founder of 3Back, writes and teaches about Operational Grip, leadership, organizational effectiveness and team execution.",
+		indexability: "index, follow",
+		social: {
+			title: "Douglas Shimp | 3Back",
+			description: "Douglas Shimp, founder of 3Back, writes and teaches about Operational Grip, leadership, organizational effectiveness and team execution.",
+			type: "website",
+		},
+		structuredData: {
+			"@context": "https://schema.org",
+			"@graph": [
+				{
+					"@type": "ProfilePage",
+					"@id": `${douglasShimpUrl}#webpage`,
+					url: douglasShimpUrl,
+					name: "Douglas Shimp | 3Back",
+					description: "Douglas Shimp, founder of 3Back, writes and teaches about Operational Grip, leadership, organizational effectiveness and team execution.",
+					isPartOf: { "@id": websiteId },
+					mainEntity: { "@id": douglasShimpPersonId },
+					relatedLink: [douglasShimpLinkedInUrl, douglasShimpSubstackUrl],
+				},
+				{
+					"@type": "Person",
+					"@id": douglasShimpPersonId,
+					name: "Douglas Shimp",
+					alternateName: "Doug Shimp",
+					url: douglasShimpUrl,
+					jobTitle: "Senior Agility Instructor",
+					worksFor: { "@id": organizationId },
+					sameAs: [douglasShimpLinkedInUrl],
+				},
+				{
+					"@type": "Blog",
+					"@id": `${douglasShimpSubstackUrl}#publication`,
+					url: douglasShimpSubstackUrl,
+					author: { "@id": douglasShimpPersonId },
+				},
+			],
+		},
+	},
 	"/team/dan-rawsthorne": { status: "complete", path: "/team/dan-rawsthorne", title: "Dan Rawsthorne | 3Back", description: "Dan Rawsthorne, Chief Scientist at 3Back. Mathematics, military systems experience, and long practice helping organizations improve how work gets done.", indexability: "index, follow", social: { title: "Dan Rawsthorne | 3Back", description: "Dan Rawsthorne, Chief Scientist at 3Back. Mathematics, military systems experience, and long practice helping organizations improve how work gets done.", type: "website" } },
 	"/team/marcelo-lopez-jr": { status: "complete", path: "/team/marcelo-lopez-jr", title: "Marcelo Lopez Jr. | 3Back", description: "Marcelo Lopez Jr., instructor at 3Back. Three decades in regulated product development and bilingual delivery of practical team methods.", indexability: "index, follow", social: { title: "Marcelo Lopez Jr. | 3Back", description: "Marcelo Lopez Jr., instructor at 3Back. Three decades in regulated product development and bilingual delivery of practical team methods.", type: "website" } },
 	"/team/aj-biddles": { status: "complete", path: "/team/aj-biddles", title: "AJ Biddles | 3Back", description: "AJ Biddles, instructor at 3Back. Developer and craftsman focused on clean code, fast feedback, and how teams build software.", indexability: "index, follow", social: { title: "AJ Biddles | 3Back", description: "AJ Biddles, instructor at 3Back. Developer and craftsman focused on clean code, fast feedback, and how teams build software.", type: "website" } },
